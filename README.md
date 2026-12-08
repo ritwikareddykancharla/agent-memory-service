@@ -1,6 +1,6 @@
 # Agent memory service
 
-**Live UI:** https://d3ou6cyk65v5bp.cloudfront.net · **Design:** [doc/system_design.md](doc/system_design.md) · **Diagram:** [doc/architecture.excalidraw](doc/architecture.excalidraw)
+**Live UI:** https://d3ou6cyk65v5bp.cloudfront.net · **Design:** [doc/system_design.md](doc/system_design.md)
 
 Memory for conversational agents, built as a standalone HTTP service with its own API instead of a module inside one agent. An agent posts each conversation turn to the service and asks it what is relevant before answering. The service keeps three stores per user:
 
@@ -14,45 +14,12 @@ The repository also contains the two baselines it is measured against (a sliding
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    agent[Agent or any client] -->|X-API-Key, Idempotency-Key| api[HTTP API<br/>FastAPI]
+![Architecture: agent, HTTP API, write path, read path, scheduler, the three stores, and the failure and recovery path](doc/architecture.svg)
 
-    subgraph write [Write path: POST /v1/memory/turns]
-        extract[Extract facts<br/>LLMClient] --> embed[Embed text<br/>Embedder]
-        embed --> txn[One transaction:<br/>episode, window row,<br/>entity resolution, fact versions,<br/>contradictions, budget,<br/>idempotency record]
-    end
-
-    subgraph read [Read path: POST /v1/memory/search]
-        link[Link entities<br/>in the query] --> rank[Score = relevance<br/>+ recency + importance]
-    end
-
-    subgraph sched [Scheduler]
-        cons[Consolidation<br/>old sessions to summaries]
-        forget[Forgetting<br/>decay and byte budget]
-    end
-
-    subgraph db [SQLite or PostgreSQL, every row keyed by tenant]
-        st[(Short-term store)]
-        ep[(Episodic store)]
-        sem[(Semantic store:<br/>entities, fact versions,<br/>contradictions)]
-        idem[(Idempotency log)]
-    end
-
-    api --> extract
-    api --> link
-    txn --> st & ep & sem & idem
-    rank --> ep & sem
-    cons --> ep & sem
-    forget --> ep & sem
-
-    api -. process killed mid-write:<br/>transaction rolls back .-> txn
-    agent -. restart, retry with the same key:<br/>answered from the log or executed once .-> api
-```
+Drawn in Excalidraw. Source: [`doc/architecture.excalidraw`](doc/architecture.excalidraw) (open it at excalidraw.com to edit); regenerate with `python doc/make_architecture.py`.
 
 - Low-level design, data model, sequence diagrams and failure modes: [`doc/system_design.md`](doc/system_design.md)
 - API specification: [`doc/api.md`](doc/api.md)
-- Editable diagram (opens at excalidraw.com): [`doc/architecture.excalidraw`](doc/architecture.excalidraw)
 
 ## Quickstart
 
@@ -281,7 +248,7 @@ bench/record_trace.py       recorded run for the UI bench/run_bedrock.sh  real-m
 bench/render_readme.py      writes the results sections of this file from bench/results/*.json
 bench/results/              results.json, bedrock_<model>.json
 ui/                         index.html, app.js, styles.css, data/
-doc/                        system_design.md, api.md, architecture.excalidraw
+doc/                        system_design.md, api.md, architecture.excalidraw (+ rendered .svg)
 ```
 
 ## License
