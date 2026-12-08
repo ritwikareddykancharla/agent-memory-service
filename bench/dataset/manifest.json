@@ -1,0 +1,31 @@
+{
+  "seed": 20261208,
+  "generator": "bench/generate_dataset.py",
+  "file": "conversations.jsonl.gz",
+  "sha256_uncompressed": "76015f37d023ffad3ad7ce4784fade37aded54fd686f37917ccec48c5dab6cd5",
+  "conversations": 520,
+  "tenants": 52,
+  "sessions": 3413,
+  "turns": 47000,
+  "user_turns_by_kind": {
+    "chitchat": 4379,
+    "contradiction": 828,
+    "correction": 485,
+    "distractor": 3925,
+    "multi": 1293,
+    "plant": 8252,
+    "reaffirm": 1420,
+    "reply": 23500,
+    "update": 2918
+  },
+  "facts": 8252,
+  "fact_updates": 3403,
+  "contradictions": 828,
+  "questions": 9278,
+  "questions_by_type": {
+    "as_of": 1026,
+    "contested": 828,
+    "current": 2455,
+    "recall": 4969
+  }
+}

@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv sync --frozen
+      - name: Lint
+        run: uv run ruff check src bench tests
+      - name: Tests
+        run: uv run pytest -q
+      - name: Benchmark smoke run (30 conversations, scripted model)
+        run: uv run python -m bench.run_benchmark --limit 30 --skip-http --out /tmp/results.json

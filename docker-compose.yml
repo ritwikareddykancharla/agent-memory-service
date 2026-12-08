@@ -1,0 +1,41 @@
+# Unbuilt on the author's machine (no Docker available there). See README "Docker".
+#   docker compose up --build                      SQLite on a named volume
+#   docker compose --profile postgres up --build   PostgreSQL instead (image must be built with the postgres extra)
+services:
+  memory:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      AMS_ADMIN_KEY: ${AMS_ADMIN_KEY:-dev-admin-key}
+      AMS_DATABASE_URL: ${AMS_DATABASE_URL:-sqlite:////data/memory.db}
+      AMS_MAINTENANCE_INTERVAL_S: ${AMS_MAINTENANCE_INTERVAL_S:-300}
+      AMS_LLM: ${AMS_LLM:-scripted}
+      AMS_EMBEDDER: ${AMS_EMBEDDER:-hashing}
+      AWS_REGION: ${AWS_REGION:-us-west-2}
+      BEDROCK_LLM_MODEL_ID: ${BEDROCK_LLM_MODEL_ID:-us.anthropic.claude-sonnet-4-6}
+      BEDROCK_EMBED_MODEL_ID: ${BEDROCK_EMBED_MODEL_ID:-amazon.titan-embed-text-v2:0}
+    volumes:
+      - memory-data:/data
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: memory
+      POSTGRES_PASSWORD: memory
+      POSTGRES_DB: memory
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U memory"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  memory-data:
+  pg-data:

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent memory service: inspector and benchmark results</title>
+<meta name="description" content="Inspector for a standalone agent memory service: what each turn wrote to the short-term, episodic and semantic stores, how facts were superseded, what was retrieved and why, and measurements against two baselines.">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("ams-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#inspector">Skip to the inspector</a>
+
+<header class="top">
+  <div class="top-row">
+    <h1>Agent memory service</h1>
+    <button id="theme" type="button" class="ghost" aria-label="Switch between light and dark theme">Dark theme</button>
+  </div>
+  <p class="lede">A memory API that any agent can call. It keeps three stores per user: a short-term window of recent turns, an episodic store of past turns with timestamps, and a semantic store of facts about entities. This page shows one recorded conversation going through it, four injected failures, and measurements against a sliding window and a plain vector search.</p>
+  <p class="notice" id="model-notice">Loading results.</p>
+  <nav aria-label="Sections">
+    <a href="#architecture">Architecture</a>
+    <a href="#inspector">Inspector</a>
+    <a href="#failures">Failure runs</a>
+    <a href="#results">Results</a>
+    <a href="#bedrock">Real-model run</a>
+  </nav>
+</header>
+
+<main>
+<section id="architecture" aria-labelledby="h-arch">
+  <h2 id="h-arch">Architecture</h2>
+  <p class="section-note">Solid arrows are the request path. The dashed red path is what happens when the process dies in the middle of a write.</p>
+  <div class="diagram-scroll" tabindex="0" role="img" aria-label="Architecture diagram. An agent calls the HTTP API with an API key that maps to one tenant. The write path extracts facts with a model, embeds text, then commits the episode, the window row, entity resolution, fact versioning, contradiction records, budget enforcement and an idempotency record in one transaction. The read path links entities in the query, scores items by relevance, recency and importance, and returns the top results with a score breakdown. A scheduler runs consolidation and forgetting. If the process is killed during a write, the transaction rolls back, and the client's retry with the same key is either answered from the idempotency record or executed once.">
+    <svg viewBox="0 0 1080 520" class="diagram" aria-hidden="true">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker>
+        <marker id="arr-f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah-f"/></marker>
+      </defs>
+
+      <g class="node"><rect x="16" y="150" width="130" height="76" rx="6"/><text x="81" y="182" class="t">Agent</text><text x="81" y="202" class="s">any client</text></g>
+
+      <g class="node"><rect x="196" y="130" width="150" height="116" rx="6"/><text x="271" y="160" class="t">HTTP API</text><text x="271" y="182" class="s">X-API-Key → tenant</text><text x="271" y="200" class="s">Idempotency-Key</text><text x="271" y="218" class="s">404 for foreign ids</text></g>
+
+      <g class="group"><rect x="396" y="24" width="330" height="222" rx="8"/><text x="412" y="46" class="g">Write path, POST /v1/memory/turns</text></g>
+      <g class="node"><rect x="412" y="60" width="140" height="56" rx="6"/><text x="482" y="84" class="t">Extract facts</text><text x="482" y="102" class="s">LLMClient</text></g>
+      <g class="node"><rect x="570" y="60" width="140" height="56" rx="6"/><text x="640" y="84" class="t">Embed text</text><text x="640" y="102" class="s">Embedder</text></g>
+      <g class="node txn"><rect x="412" y="134" width="298" height="98" rx="6"/><text x="561" y="156" class="t">One transaction</text><text x="561" y="176" class="s">episode · window row · entity resolution</text><text x="561" y="194" class="s">fact versions · contradictions · budget</text><text x="561" y="212" class="s">idempotency record</text></g>
+
+      <g class="group"><rect x="396" y="270" width="330" height="112" rx="8"/><text x="412" y="292" class="g">Read path, POST /v1/memory/search</text></g>
+      <g class="node"><rect x="412" y="304" width="140" height="64" rx="6"/><text x="482" y="330" class="t">Link entities</text><text x="482" y="348" class="s">aliases in query</text></g>
+      <g class="node"><rect x="570" y="304" width="140" height="64" rx="6"/><text x="640" y="326" class="t">Score and rank</text><text x="640" y="344" class="s">relevance · recency</text><text x="640" y="360" class="s">· importance</text></g>
+
+      <g class="group"><rect x="396" y="406" width="330" height="92" rx="8"/><text x="412" y="428" class="g">Scheduler</text></g>
+      <g class="node"><rect x="412" y="438" width="140" height="46" rx="6"/><text x="482" y="458" class="t">Consolidation</text><text x="482" y="474" class="s">sessions → summary</text></g>
+      <g class="node"><rect x="570" y="438" width="140" height="46" rx="6"/><text x="640" y="458" class="t">Forgetting</text><text x="640" y="474" class="s">decay + byte budget</text></g>
+
+      <g class="group stores"><rect x="790" y="24" width="274" height="474" rx="8"/><text x="806" y="46" class="g">SQLite or PostgreSQL, rows keyed by tenant</text></g>
+      <g class="node st-short"><rect x="806" y="62" width="242" height="70" rx="6"/><text x="927" y="88" class="t">Short-term store</text><text x="927" y="108" class="s">last N turns per session</text></g>
+      <g class="node st-epi"><rect x="806" y="148" width="242" height="88" rx="6"/><text x="927" y="174" class="t">Episodic store</text><text x="927" y="194" class="s">turns and session summaries</text><text x="927" y="212" class="s">timestamp · importance · vector</text></g>
+      <g class="node st-sem"><rect x="806" y="252" width="242" height="106" rx="6"/><text x="927" y="278" class="t">Semantic store</text><text x="927" y="298" class="s">entities and aliases</text><text x="927" y="316" class="s">fact versions with validity ranges</text><text x="927" y="334" class="s">contradictions</text></g>
+      <g class="node"><rect x="806" y="374" width="242" height="52" rx="6"/><text x="927" y="396" class="t">Idempotency log</text><text x="927" y="414" class="s">key → stored response</text></g>
+      <g class="node"><rect x="806" y="440" width="242" height="44" rx="6"/><text x="927" y="467" class="t">Tenants, budgets, usage</text></g>
+
+      <path class="edge" d="M146 188H194" marker-end="url(#arr)"/>
+      <path class="edge" d="M346 170H380V88H410" marker-end="url(#arr)"/>
+      <path class="edge" d="M552 88H568" marker-end="url(#arr)"/>
+      <path class="edge" d="M640 116V132" marker-end="url(#arr)"/>
+      <path class="edge" d="M710 183H788" marker-end="url(#arr)"/>
+      <path class="edge" d="M346 206H380V336H410" marker-end="url(#arr)"/>
+      <path class="edge" d="M552 336H568" marker-end="url(#arr)"/>
+      <path class="edge" d="M788 320H712" marker-end="url(#arr)"/>
+      <path class="edge" d="M710 461H788" marker-end="url(#arr)"/>
+
+      <path class="edge fail" d="M440 232V258H300V248" marker-end="url(#arr-f)"/>
+      <text x="452" y="262" class="f">killed mid-write: transaction rolls back</text>
+      <path class="edge fail" d="M81 226V500H360V400" />
+      <path class="edge fail" d="M360 400V250" marker-end="url(#arr-f)"/>
+      <text x="92" y="492" class="f">restart, retry with the same key:</text>
+      <text x="92" y="510" class="f">answered from the log, or executed once</text>
+    </svg>
+  </div>
+</section>
+
+<section id="inspector" aria-labelledby="h-insp">
+  <h2 id="h-insp">Inspector: one recorded conversation</h2>
+  <p class="section-note" id="trace-note"></p>
+
+  <div class="tracks-wrap">
+    <div class="tracks-head">
+      <h3>How facts changed over the conversation</h3>
+      <div class="legend" aria-hidden="true">
+        <span><i class="sw v-current"></i>current</span>
+        <span><i class="sw v-superseded"></i>superseded, kept as history</span>
+        <span><i class="sw v-retracted"></i>retracted by a correction</span>
+        <span><i class="sw v-contested"></i>conflicting claim, flagged</span>
+      </div>
+    </div>
+    <p class="hint">Each row is one fact. A block starts at the turn that stated the value. Drag the slider or pick a turn below to see the state at that point.</p>
+    <label class="scrub"><span id="scrub-label">Turn</span>
+      <input type="range" id="scrub" min="0" max="0" value="0" step="1">
+    </label>
+    <div id="tracks" class="tracks"></div>
+  </div>
+
+  <div class="insp-grid">
+    <div class="pane">
+      <h3>Turns</h3>
+      <div id="turns" class="turns" role="listbox" aria-label="Conversation turns" tabindex="0"></div>
+    </div>
+    <div class="pane">
+      <h3 id="turn-title">What this turn wrote</h3>
+      <div id="turn-detail"></div>
+      <h3>Entities and the names that resolved to them</h3>
+      <div id="entities" class="entities"></div>
+    </div>
+  </div>
+
+  <div class="pane retrieval">
+    <h3>What was retrieved for a question, and why</h3>
+    <div class="q-pick">
+      <label for="q-select">Question</label>
+      <select id="q-select"></select>
+    </div>
+    <div id="question"></div>
+  </div>
+</section>
+
+<section id="failures" aria-labelledby="h-fail">
+  <h2 id="h-fail">Failure runs</h2>
+  <p class="section-note">Four faults were injected on purpose. Each panel reports what the service did, as measured by the benchmark runner.</p>
+  <div class="tabs" role="tablist" aria-label="Injected failures">
+    <button role="tab" aria-selected="true" data-tab="crash" id="tab-crash">Restart during a write</button>
+    <button role="tab" aria-selected="false" data-tab="stream" id="tab-stream">Contradictory fact stream</button>
+    <button role="tab" aria-selected="false" data-tab="budget" id="tab-budget">Memory budget exhausted</button>
+    <button role="tab" aria-selected="false" data-tab="tenant" id="tab-tenant">Cross-tenant reads</button>
+  </div>
+  <div id="fail-panel" class="pane" role="tabpanel"></div>
+</section>
+
+<section id="results" aria-labelledby="h-res">
+  <h2 id="h-res">Results against both baselines</h2>
+  <p class="section-note" id="results-note"></p>
+  <div id="results-main" class="table-scroll"></div>
+  <div class="two">
+    <div class="pane"><h3>Recall@5 on planted facts, by distance in turns</h3><div id="chart-distance"></div></div>
+    <div class="pane"><h3>Stored bytes per user after each session</h3><div id="chart-storage"></div></div>
+  </div>
+  <div class="two">
+    <div class="pane"><h3>Latency</h3><div id="latency" class="table-scroll"></div></div>
+    <div class="pane"><h3>Read latency as one user's store grows</h3><div id="scale" class="table-scroll"></div></div>
+  </div>
+</section>
+
+<section id="bedrock" aria-labelledby="h-bed">
+  <h2 id="h-bed">Real-model run</h2>
+  <div id="bedrock-body" class="pane"></div>
+</section>
+</main>
+
+<footer>
+  <p>Every number on this page is read from <code>data/results.json</code>, <code>data/trace.json</code> and <code>data/bedrock.json</code>, which the benchmark scripts in <code>bench/</code> write. Nothing is typed in by hand.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

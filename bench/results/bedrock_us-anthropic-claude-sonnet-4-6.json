@@ -1,0 +1,5889 @@
+{
+ "meta": {
+  "model": "us.anthropic.claude-sonnet-4-6",
+  "model_label": "Amazon Bedrock us.anthropic.claude-sonnet-4-6 (real model calls)",
+  "region": "us-west-2",
+  "generated_at": "2026-12-08T22:01:47+0530",
+  "conv_id": "t40-u00",
+  "turns": 64,
+  "subset_note": "One conversation. Too small for rates to be compared with the 520-conversation scripted run; read the counts.",
+  "embedder": "hashing-bow-256",
+  "duration_s": 277.2
+ },
+ "model_calls": {
+  "calls": 33,
+  "input_tokens": 10981,
+  "output_tokens": 1711,
+  "latency": {
+   "n": 33,
+   "p50_ms": 968.0746,
+   "p95_ms": 2206.2642,
+   "p99_ms": 2225.0311,
+   "mean_ms": 1214.1905
+  },
+  "estimated_cost_usd": 0.0586,
+  "price_assumption_usd_per_mtok": {
+   "input": 3.0,
+   "output": 15.0
+  }
+ },
+ "extraction_vs_labels": {
+  "user_turns": 32,
+  "fact_turns": 24,
+  "value_extracted": 23,
+  "cue_correct": 22,
+  "non_fact_turns": 8,
+  "non_fact_turns_with_spurious_fact": 0,
+  "contradictions_truth": 1,
+  "contradictions_flagged": 1,
+  "contradictions_true_positive": 1,
+  "per_turn": [
+   {
+    "turn": 0,
+    "label": "chitchat",
+    "text": "How should I prepare for a performance review?",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 2,
+    "label": "plant",
+    "text": "Pendlewick Materials's headquarters is Leeds.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 4,
+    "label": "chitchat",
+    "text": "What is the point of a retrospective?",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 6,
+    "label": "plant",
+    "text": "For the record, my preferred editor is TextMate.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 8,
+    "label": "plant",
+    "text": "Note that Pendlewick Materials's primary contact is Idris Mensah.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 10,
+    "label": "chitchat",
+    "text": "Explain idempotency in one sentence.",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 12,
+    "label": "plant",
+    "text": "My badge code is BDG-8B5FB7.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 14,
+    "label": "plant",
+    "text": "My car model is Mazda CX-5.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 16,
+    "label": "plant",
+    "text": "My phone model is Redmi Note 13.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 18,
+    "label": "chitchat",
+    "text": "I want to tidy my inbox this week.",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 20,
+    "label": "distractor",
+    "text": "A podcast guest said their phone model was Galaxy S24 for years.",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 22,
+    "label": "plant",
+    "text": "Dr. Keiko Yilmaz's role is staff engineer.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 24,
+    "label": "multi",
+    "text": "One of my hobbies is chess.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "add_value"
+    ]
+   },
+   {
+    "turn": 26,
+    "label": "correction",
+    "text": "Actually, my preferred editor is Zed, not TextMate.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "supersede"
+    ]
+   },
+   {
+    "turn": 28,
+    "label": "plant",
+    "text": "Note that Priya Xanthos's preferred editor is Vim.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 30,
+    "label": "plant",
+    "text": "Underhill Provisions's renewal month is December.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 32,
+    "label": "distractor",
+    "text": "I read an article about how people choose a account tier; one person there picked Premier.",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 34,
+    "label": "multi",
+    "text": "One of my hobbies is archery.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "add_value"
+    ]
+   },
+   {
+    "turn": 36,
+    "label": "plant",
+    "text": "Mr. Priya Xanthos's office location is Graz.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 38,
+    "label": "plant",
+    "text": "For the record, Underhill Provisions Union's primary contact is Farid Haddad.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 40,
+    "label": "chitchat",
+    "text": "What is a good checklist before a release?",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 42,
+    "label": "plant",
+    "text": "Just so you know, my project codename is Zephyr.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 44,
+    "label": "plant",
+    "text": "Just so you know, my favorite airline is Calypso Air.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 46,
+    "label": "multi",
+    "text": "One of my hobbies is trail running.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "add_value"
+    ]
+   },
+   {
+    "turn": 48,
+    "label": "plant",
+    "text": "UPU's account tier is Platinum.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 50,
+    "label": "update",
+    "text": "Mr. Priya Xathos's office location has changed to Turin.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "supersede"
+    ]
+   },
+   {
+    "turn": 52,
+    "label": "distractor",
+    "text": "Years ago my favorite airline was Atlas Airlines, long before any of this.",
+    "spurious_facts": 0,
+    "ops": []
+   },
+   {
+    "turn": 54,
+    "label": "plant",
+    "text": "Just so you know, my employer is Copperfield Energy.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "insert"
+    ]
+   },
+   {
+    "turn": 56,
+    "label": "update",
+    "text": "My project codename is now Wolfram, it used to be Zephyr.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "supersede"
+    ]
+   },
+   {
+    "turn": 58,
+    "label": "contradiction",
+    "text": "As I said, my phone model is Nothing Phone 2.",
+    "value_extracted": true,
+    "cue_correct": true,
+    "extra_facts": 0,
+    "ops": [
+     "contradiction"
+    ]
+   },
+   {
+    "turn": 60,
+    "label": "reaffirm",
+    "text": "Reminder that my preferred editor is Zed.",
+    "value_extracted": true,
+    "cue_correct": false,
+    "extra_facts": 0,
+    "ops": [
+     "reinforce"
+    ]
+   },
+   {
+    "turn": 62,
+    "label": "plant",
+    "text": "For the record, Keiko's home city is Stavanger.",
+    "value_extracted": false,
+    "cue_correct": false,
+    "extra_facts": 0,
+    "ops": []
+   }
+  ]
+ },
+ "questions": {
+  "memory_service_bedrock_extractor": {
+   "recall": {
+    "n": 12,
+    "hit_at_5": 12,
+    "first_mention_correct": 12
+   },
+   "current": {
+    "n": 3,
+    "hit_at_5": 3,
+    "first_mention_correct": 3
+   },
+   "as_of": {
+    "n": 1,
+    "hit_at_5": 1,
+    "first_mention_correct": 1
+   },
+   "contested": {
+    "n": 1,
+    "hit_at_5": 1,
+    "first_mention_correct": 1
+   }
+  },
+  "memory_service_scripted_extractor_0pct_error": {
+   "recall": {
+    "n": 12,
+    "hit_at_5": 12,
+    "first_mention_correct": 12
+   },
+   "current": {
+    "n": 3,
+    "hit_at_5": 3,
+    "first_mention_correct": 3
+   },
+   "as_of": {
+    "n": 1,
+    "hit_at_5": 1,
+    "first_mention_correct": 1
+   },
+   "contested": {
+    "n": 1,
+    "hit_at_5": 1,
+    "first_mention_correct": 1
+   }
+  },
+  "naive_vector": {
+   "recall": {
+    "n": 12,
+    "hit_at_5": 12,
+    "first_mention_correct": 12
+   },
+   "current": {
+    "n": 3,
+    "hit_at_5": 3,
+    "first_mention_correct": 1
+   },
+   "as_of": {
+    "n": 1,
+    "hit_at_5": 1,
+    "first_mention_correct": 1
+   },
+   "contested": {
+    "n": 1,
+    "hit_at_5": 1,
+    "first_mention_correct": 0
+   }
+  },
+  "sliding_window": {
+   "recall": {
+    "n": 12,
+    "hit_at_5": 1,
+    "first_mention_correct": 4
+   },
+   "current": {
+    "n": 3,
+    "hit_at_5": 1,
+    "first_mention_correct": 3
+   },
+   "as_of": {
+    "n": 1,
+    "hit_at_5": 0,
+    "first_mention_correct": 1
+   },
+   "contested": {
+    "n": 1,
+    "hit_at_5": 0,
+    "first_mention_correct": 0
+   }
+  },
+  "total": 17
+ },
+ "consolidation": {
+  "sessions": 2,
+  "episodes_compacted": 26,
+  "bytes_before": 27693,
+  "bytes_after": 2377,
+  "facts_recovered": 0,
+  "summaries_failed": 0
+ },
+ "trace": {
+  "meta": {
+   "conv_id": "t40-u00",
+   "model": "Amazon Bedrock us.anthropic.claude-sonnet-4-6",
+   "embedder": "hashing-bow-256",
+   "scripted_extractor": null,
+   "sliding_window_n": 20,
+   "window_turns": 12,
+   "note": "Recorded by bench/record_trace.py from one dataset conversation."
+  },
+  "conversation": {
+   "user_name": "Ilse Szabo",
+   "truth_entities": {
+    "o0": {
+     "aliases": [
+      "Pendlewick Materials Collective Inc.",
+      "Pendlewick Materials Collective",
+      "PMC",
+      "Pendlewick Materials",
+      "Pendlewick"
+     ],
+     "canonical": "Pendlewick Materials Collective",
+     "type": "org"
+    },
+    "o1": {
+     "aliases": [
+      "Underhill Provisions Union LLC",
+      "Underhill Provisions Union",
+      "UPU",
+      "Underhill Provisions",
+      "Underhill"
+     ],
+     "canonical": "Underhill Provisions Union",
+     "type": "org"
+    },
+    "p0": {
+     "aliases": [
+      "Dr. Keiko Yilmaz",
+      "Keiko Yilmaz",
+      "Yilmaz",
+      "Dr. Yilmaz",
+      "Keiko"
+     ],
+     "canonical": "Keiko Yilmaz",
+     "type": "person"
+    },
+    "p1": {
+     "aliases": [
+      "Mr. Priya Xanthos",
+      "Priya Xanthos",
+      "Xanthos",
+      "Mr. Xanthos",
+      "Priya"
+     ],
+     "canonical": "Priya Xanthos",
+     "type": "person"
+    }
+   },
+   "sessions": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04"
+   ],
+   "turns": 64
+  },
+  "turns": [
+   {
+    "i": 0,
+    "session": "s00",
+    "role": "user",
+    "text": "How should I prepare for a performance review?",
+    "ts": 1751957756.692,
+    "label": "chitchat",
+    "episode_id": "ep_fc55861b9b00ad076cff",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 1,
+     "episodic_rows": 1,
+     "semantic_rows": 0,
+     "semantic_current": 0,
+     "bytes": 1070
+    }
+   },
+   {
+    "i": 1,
+    "session": "s00",
+    "role": "assistant",
+    "text": "List outcomes with evidence, note what you learned, and bring goals for next period.",
+    "ts": 1751957828.809,
+    "label": "reply",
+    "episode_id": "ep_c7fba1efd9ad603ec1d9",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 2,
+     "episodic_rows": 2,
+     "semantic_rows": 0,
+     "semantic_current": 0,
+     "bytes": 2178
+    }
+   },
+   {
+    "i": 2,
+    "session": "s00",
+    "role": "user",
+    "text": "Pendlewick Materials's headquarters is Leeds.",
+    "ts": 1751957858.809,
+    "label": "plant",
+    "episode_id": "ep_7d332b34178820daed85",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Pendlewick Materials",
+      "mention": "Pendlewick Materials",
+      "resolution": "new",
+      "entity_created": true,
+      "attribute": "headquarters",
+      "value": "Leeds",
+      "cue": "assert",
+      "fact_id": "f_f626c6f831244a921139"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 3,
+     "episodic_rows": 3,
+     "semantic_rows": 1,
+     "semantic_current": 1,
+     "bytes": 4288
+    }
+   },
+   {
+    "i": 3,
+    "session": "s00",
+    "role": "assistant",
+    "text": "Understood, Pendlewick Materials Collective's headquarters is Leeds.",
+    "ts": 1751957884.863,
+    "label": "reply",
+    "episode_id": "ep_a4ffbc4a225a9427cfff",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 4,
+     "episodic_rows": 4,
+     "semantic_rows": 1,
+     "semantic_current": 1,
+     "bytes": 5380
+    }
+   },
+   {
+    "i": 4,
+    "session": "s00",
+    "role": "user",
+    "text": "What is the point of a retrospective?",
+    "ts": 1751957947.886,
+    "label": "chitchat",
+    "episode_id": "ep_3841283c8691c3258fb8",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 5,
+     "episodic_rows": 5,
+     "semantic_rows": 1,
+     "semantic_current": 1,
+     "bytes": 6441
+    }
+   },
+   {
+    "i": 5,
+    "session": "s00",
+    "role": "assistant",
+    "text": "To agree on one or two concrete changes to how the team works.",
+    "ts": 1751958033.85,
+    "label": "reply",
+    "episode_id": "ep_3be33a9e5435c3a5adce",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 6,
+     "episodic_rows": 6,
+     "semantic_rows": 1,
+     "semantic_current": 1,
+     "bytes": 7527
+    }
+   },
+   {
+    "i": 6,
+    "session": "s00",
+    "role": "user",
+    "text": "For the record, my preferred editor is TextMate.",
+    "ts": 1751958093.661,
+    "label": "plant",
+    "episode_id": "ep_14585492a2cb4fc2e242",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "preferred editor",
+      "value": "TextMate",
+      "cue": "assert",
+      "fact_id": "f_8f8c539414cd7da29d09"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 7,
+     "episodic_rows": 7,
+     "semantic_rows": 2,
+     "semantic_current": 2,
+     "bytes": 9647
+    }
+   },
+   {
+    "i": 7,
+    "session": "s00",
+    "role": "assistant",
+    "text": "Got it, thanks.",
+    "ts": 1751958163.042,
+    "label": "reply",
+    "episode_id": "ep_53085183bef579a8ddba",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 8,
+     "episodic_rows": 8,
+     "semantic_rows": 2,
+     "semantic_current": 2,
+     "bytes": 10686
+    }
+   },
+   {
+    "i": 8,
+    "session": "s00",
+    "role": "user",
+    "text": "Note that Pendlewick Materials's primary contact is Idris Mensah.",
+    "ts": 1751958194.327,
+    "label": "plant",
+    "episode_id": "ep_b3fb4b411612922cc334",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Pendlewick Materials",
+      "mention": "Pendlewick Materials",
+      "resolution": "exact_alias",
+      "entity_created": false,
+      "attribute": "primary contact",
+      "value": "Idris Mensah",
+      "cue": "assert",
+      "fact_id": "f_440178592484e552e2fb"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 9,
+     "episodic_rows": 9,
+     "semantic_rows": 3,
+     "semantic_current": 3,
+     "bytes": 12826
+    }
+   },
+   {
+    "i": 9,
+    "session": "s00",
+    "role": "assistant",
+    "text": "Noted.",
+    "ts": 1751958267.014,
+    "label": "reply",
+    "episode_id": "ep_54229193c1e21bee6dc8",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 10,
+     "episodic_rows": 10,
+     "semantic_rows": 3,
+     "semantic_current": 3,
+     "bytes": 13856
+    }
+   },
+   {
+    "i": 10,
+    "session": "s00",
+    "role": "user",
+    "text": "Explain idempotency in one sentence.",
+    "ts": 1751958316.389,
+    "label": "chitchat",
+    "episode_id": "ep_c7d228cc605a849f2aa2",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 11,
+     "episodic_rows": 11,
+     "semantic_rows": 3,
+     "semantic_current": 3,
+     "bytes": 14916
+    }
+   },
+   {
+    "i": 11,
+    "session": "s00",
+    "role": "assistant",
+    "text": "Doing the operation twice leaves the system in the same state as doing it once.",
+    "ts": 1751958387.738,
+    "label": "reply",
+    "episode_id": "ep_152b8da1aa9d7b9ecf2d",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 12,
+     "semantic_rows": 3,
+     "semantic_current": 3,
+     "bytes": 16019
+    }
+   },
+   {
+    "i": 12,
+    "session": "s00",
+    "role": "user",
+    "text": "My badge code is BDG-8B5FB7.",
+    "ts": 1751958469.937,
+    "label": "plant",
+    "episode_id": "ep_e78ba05d8af7de47f0d1",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "badge code",
+      "value": "BDG-8B5FB7",
+      "cue": "assert",
+      "fact_id": "f_35649a91fa5ade59285a"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 13,
+     "semantic_rows": 4,
+     "semantic_current": 4,
+     "bytes": 18115
+    }
+   },
+   {
+    "i": 13,
+    "session": "s00",
+    "role": "assistant",
+    "text": "Got it, your badge code is BDG-8B5FB7.",
+    "ts": 1751958549.94,
+    "label": "reply",
+    "episode_id": "ep_955b70c2d1903ac35d56",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 14,
+     "semantic_rows": 4,
+     "semantic_current": 4,
+     "bytes": 19177
+    }
+   },
+   {
+    "i": 14,
+    "session": "s01",
+    "role": "user",
+    "text": "My car model is Mazda CX-5.",
+    "ts": 1753126551.122,
+    "label": "plant",
+    "episode_id": "ep_38ad16583960b62570f9",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "car model",
+      "value": "Mazda CX-5",
+      "cue": "assert",
+      "fact_id": "f_8fecf5bb12e8aab2c8d4"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 1,
+     "episodic_rows": 15,
+     "semantic_rows": 5,
+     "semantic_current": 5,
+     "bytes": 21271
+    }
+   },
+   {
+    "i": 15,
+    "session": "s01",
+    "role": "assistant",
+    "text": "Noted.",
+    "ts": 1753126632.416,
+    "label": "reply",
+    "episode_id": "ep_1ba94117678810e8457a",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 2,
+     "episodic_rows": 16,
+     "semantic_rows": 5,
+     "semantic_current": 5,
+     "bytes": 22301
+    }
+   },
+   {
+    "i": 16,
+    "session": "s01",
+    "role": "user",
+    "text": "My phone model is Redmi Note 13.",
+    "ts": 1753126685.596,
+    "label": "plant",
+    "episode_id": "ep_fa439a72bbf8de2a276a",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "phone model",
+      "value": "Redmi Note 13",
+      "cue": "assert",
+      "fact_id": "f_af1ce25e0d2fc5b75e12"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 3,
+     "episodic_rows": 17,
+     "semantic_rows": 6,
+     "semantic_current": 6,
+     "bytes": 24405
+    }
+   },
+   {
+    "i": 17,
+    "session": "s01",
+    "role": "assistant",
+    "text": "Thanks, I have that.",
+    "ts": 1753126714.378,
+    "label": "reply",
+    "episode_id": "ep_72eae3bbc3088e36cf50",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 4,
+     "episodic_rows": 18,
+     "semantic_rows": 6,
+     "semantic_current": 6,
+     "bytes": 25449
+    }
+   },
+   {
+    "i": 18,
+    "session": "s01",
+    "role": "user",
+    "text": "I want to tidy my inbox this week.",
+    "ts": 1753126748.783,
+    "label": "chitchat",
+    "episode_id": "ep_cd26c3de52f3d089f268",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 5,
+     "episodic_rows": 19,
+     "semantic_rows": 6,
+     "semantic_current": 6,
+     "bytes": 26507
+    }
+   },
+   {
+    "i": 19,
+    "session": "s01",
+    "role": "assistant",
+    "text": "Sort by sender, archive anything older than a month, and unsubscribe as you go.",
+    "ts": 1753126780.643,
+    "label": "reply",
+    "episode_id": "ep_65eb1d1ab89f949824f5",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 6,
+     "episodic_rows": 20,
+     "semantic_rows": 6,
+     "semantic_current": 6,
+     "bytes": 27610
+    }
+   },
+   {
+    "i": 20,
+    "session": "s01",
+    "role": "user",
+    "text": "A podcast guest said their phone model was Galaxy S24 for years.",
+    "ts": 1753126862.217,
+    "label": "distractor",
+    "episode_id": "ep_685309bb86ece6c3e548",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 7,
+     "episodic_rows": 21,
+     "semantic_rows": 6,
+     "semantic_current": 6,
+     "bytes": 28698
+    }
+   },
+   {
+    "i": 21,
+    "session": "s01",
+    "role": "assistant",
+    "text": "Understood.",
+    "ts": 1753126932.843,
+    "label": "reply",
+    "episode_id": "ep_77ebe9b8cc76ad115de1",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 8,
+     "episodic_rows": 22,
+     "semantic_rows": 6,
+     "semantic_current": 6,
+     "bytes": 29733
+    }
+   },
+   {
+    "i": 22,
+    "session": "s01",
+    "role": "user",
+    "text": "Dr. Keiko Yilmaz's role is staff engineer.",
+    "ts": 1753126976.476,
+    "label": "plant",
+    "episode_id": "ep_696008efc54713e35310",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Dr. Keiko Yilmaz",
+      "mention": "Dr. Keiko Yilmaz",
+      "resolution": "new",
+      "entity_created": true,
+      "attribute": "role",
+      "value": "staff engineer",
+      "cue": "assert",
+      "fact_id": "f_48743335393725d2bdd5"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 9,
+     "episodic_rows": 23,
+     "semantic_rows": 7,
+     "semantic_current": 7,
+     "bytes": 31841
+    }
+   },
+   {
+    "i": 23,
+    "session": "s01",
+    "role": "assistant",
+    "text": "Understood, Keiko Yilmaz's role is staff engineer.",
+    "ts": 1753127058.984,
+    "label": "reply",
+    "episode_id": "ep_6deb4c32df7990d389b8",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 10,
+     "episodic_rows": 24,
+     "semantic_rows": 7,
+     "semantic_current": 7,
+     "bytes": 32915
+    }
+   },
+   {
+    "i": 24,
+    "session": "s01",
+    "role": "user",
+    "text": "One of my hobbies is chess.",
+    "ts": 1753127083.66,
+    "label": "multi",
+    "episode_id": "ep_c11f85bfc56653331a0a",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "add_value",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "hobby",
+      "value": "chess",
+      "cue": "assert",
+      "fact_id": "f_84d589232d60cb9f8005"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 11,
+     "episodic_rows": 25,
+     "semantic_rows": 8,
+     "semantic_current": 8,
+     "bytes": 35000
+    }
+   },
+   {
+    "i": 25,
+    "session": "s01",
+    "role": "assistant",
+    "text": "Thanks, I have that.",
+    "ts": 1753127168.249,
+    "label": "reply",
+    "episode_id": "ep_53e0403454624a115435",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 26,
+     "semantic_rows": 8,
+     "semantic_current": 8,
+     "bytes": 36044
+    }
+   },
+   {
+    "i": 26,
+    "session": "s02",
+    "role": "user",
+    "text": "Actually, my preferred editor is Zed, not TextMate.",
+    "ts": 1753812628.578,
+    "label": "correction",
+    "episode_id": "ep_286d58b055db4b06dc1f",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "supersede",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "preferred editor",
+      "value": "Zed",
+      "cue": "correction",
+      "previous_value": "TextMate",
+      "previous_status": "retracted",
+      "fact_id": "f_88d41a1281c9e4106d4d"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 1,
+     "episodic_rows": 27,
+     "semantic_rows": 9,
+     "semantic_current": 8,
+     "bytes": 38162
+    }
+   },
+   {
+    "i": 27,
+    "session": "s02",
+    "role": "assistant",
+    "text": "Okay, saved.",
+    "ts": 1753812651.577,
+    "label": "reply",
+    "episode_id": "ep_697431d8355ea6eac1a2",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 2,
+     "episodic_rows": 28,
+     "semantic_rows": 9,
+     "semantic_current": 8,
+     "bytes": 39198
+    }
+   },
+   {
+    "i": 28,
+    "session": "s02",
+    "role": "user",
+    "text": "Note that Priya Xanthos's preferred editor is Vim.",
+    "ts": 1753812715.064,
+    "label": "plant",
+    "episode_id": "ep_46759b9ab4b90f5b7e09",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Priya Xanthos",
+      "mention": "Priya Xanthos",
+      "resolution": "new",
+      "entity_created": true,
+      "attribute": "preferred editor",
+      "value": "Vim",
+      "cue": "assert",
+      "fact_id": "f_f24444629997eb63ab5e"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 3,
+     "episodic_rows": 29,
+     "semantic_rows": 10,
+     "semantic_current": 9,
+     "bytes": 41315
+    }
+   },
+   {
+    "i": 29,
+    "session": "s02",
+    "role": "assistant",
+    "text": "Understood, Priya Xanthos's preferred editor is Vim.",
+    "ts": 1753812738.008,
+    "label": "reply",
+    "episode_id": "ep_02c950bbffe65bd580b5",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 4,
+     "episodic_rows": 30,
+     "semantic_rows": 10,
+     "semantic_current": 9,
+     "bytes": 42391
+    }
+   },
+   {
+    "i": 30,
+    "session": "s02",
+    "role": "user",
+    "text": "Underhill Provisions's renewal month is December.",
+    "ts": 1753812807.656,
+    "label": "plant",
+    "episode_id": "ep_0cce152b8fca66919c37",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Underhill Provisions",
+      "mention": "Underhill Provisions",
+      "resolution": "new",
+      "entity_created": true,
+      "attribute": "renewal month",
+      "value": "December",
+      "cue": "assert",
+      "fact_id": "f_05739ef79e5d9f8e68a3"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 5,
+     "episodic_rows": 31,
+     "semantic_rows": 11,
+     "semantic_current": 10,
+     "bytes": 44509
+    }
+   },
+   {
+    "i": 31,
+    "session": "s02",
+    "role": "assistant",
+    "text": "Understood.",
+    "ts": 1753812897.24,
+    "label": "reply",
+    "episode_id": "ep_799c7e1705addfaddcff",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 6,
+     "episodic_rows": 32,
+     "semantic_rows": 11,
+     "semantic_current": 10,
+     "bytes": 45544
+    }
+   },
+   {
+    "i": 32,
+    "session": "s02",
+    "role": "user",
+    "text": "I read an article about how people choose a account tier; one person there picked Premier.",
+    "ts": 1753812968.309,
+    "label": "distractor",
+    "episode_id": "ep_e4526375b5451e3e7fb6",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 7,
+     "episodic_rows": 33,
+     "semantic_rows": 11,
+     "semantic_current": 10,
+     "bytes": 46658
+    }
+   },
+   {
+    "i": 33,
+    "session": "s02",
+    "role": "assistant",
+    "text": "Thanks, I have that.",
+    "ts": 1753813028.571,
+    "label": "reply",
+    "episode_id": "ep_3027e35968843309348d",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 8,
+     "episodic_rows": 34,
+     "semantic_rows": 11,
+     "semantic_current": 10,
+     "bytes": 47702
+    }
+   },
+   {
+    "i": 34,
+    "session": "s02",
+    "role": "user",
+    "text": "One of my hobbies is archery.",
+    "ts": 1753813055.049,
+    "label": "multi",
+    "episode_id": "ep_1ce5d20ac4cc0508bdb0",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "add_value",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "hobby",
+      "value": "archery",
+      "cue": "assert",
+      "fact_id": "f_383c91220827a6bb1bca"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 9,
+     "episodic_rows": 35,
+     "semantic_rows": 12,
+     "semantic_current": 11,
+     "bytes": 49791
+    }
+   },
+   {
+    "i": 35,
+    "session": "s02",
+    "role": "assistant",
+    "text": "Got it, thanks.",
+    "ts": 1753813126.442,
+    "label": "reply",
+    "episode_id": "ep_a4e8ae5f3c4a74bd420f",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 10,
+     "episodic_rows": 36,
+     "semantic_rows": 12,
+     "semantic_current": 11,
+     "bytes": 50830
+    }
+   },
+   {
+    "i": 36,
+    "session": "s03",
+    "role": "user",
+    "text": "Mr. Priya Xanthos's office location is Graz.",
+    "ts": 1754073922.448,
+    "label": "plant",
+    "episode_id": "ep_bf6dddd87ab5655b99df",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Priya Xanthos",
+      "mention": "Mr. Priya Xanthos",
+      "resolution": "exact_alias",
+      "entity_created": false,
+      "attribute": "office location",
+      "value": "Graz",
+      "cue": "assert",
+      "fact_id": "f_743a7e23b6dc0b407c48"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 1,
+     "episodic_rows": 37,
+     "semantic_rows": 13,
+     "semantic_current": 12,
+     "bytes": 52941
+    }
+   },
+   {
+    "i": 37,
+    "session": "s03",
+    "role": "assistant",
+    "text": "Understood, Priya Xanthos's office location is Graz.",
+    "ts": 1754073952.861,
+    "label": "reply",
+    "episode_id": "ep_11f0dd0496c919f9a941",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 2,
+     "episodic_rows": 38,
+     "semantic_rows": 13,
+     "semantic_current": 12,
+     "bytes": 54017
+    }
+   },
+   {
+    "i": 38,
+    "session": "s03",
+    "role": "user",
+    "text": "For the record, Underhill Provisions Union's primary contact is Farid Haddad.",
+    "ts": 1754074002.506,
+    "label": "plant",
+    "episode_id": "ep_eacb0421e5bbe85ebdd3",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Underhill Provisions Union",
+      "mention": "Underhill Provisions Union",
+      "resolution": "token_subset",
+      "entity_created": false,
+      "attribute": "primary contact",
+      "value": "Farid Haddad",
+      "cue": "assert",
+      "fact_id": "f_41df7c3ac3e79a990973"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 3,
+     "episodic_rows": 39,
+     "semantic_rows": 14,
+     "semantic_current": 13,
+     "bytes": 56169
+    }
+   },
+   {
+    "i": 39,
+    "session": "s03",
+    "role": "assistant",
+    "text": "Got it, thanks.",
+    "ts": 1754074024.653,
+    "label": "reply",
+    "episode_id": "ep_fa34f2965310fb9c0b9f",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 4,
+     "episodic_rows": 40,
+     "semantic_rows": 14,
+     "semantic_current": 13,
+     "bytes": 57208
+    }
+   },
+   {
+    "i": 40,
+    "session": "s03",
+    "role": "user",
+    "text": "What is a good checklist before a release?",
+    "ts": 1754074061.244,
+    "label": "chitchat",
+    "episode_id": "ep_11eb5f2ea97247f7aaa5",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 5,
+     "episodic_rows": 41,
+     "semantic_rows": 14,
+     "semantic_current": 13,
+     "bytes": 58274
+    }
+   },
+   {
+    "i": 41,
+    "session": "s03",
+    "role": "assistant",
+    "text": "Tests green, rollback plan written, monitoring in place, owners on call.",
+    "ts": 1754074116.422,
+    "label": "reply",
+    "episode_id": "ep_d66109fcb37cdf0881f7",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 6,
+     "episodic_rows": 42,
+     "semantic_rows": 14,
+     "semantic_current": 13,
+     "bytes": 59370
+    }
+   },
+   {
+    "i": 42,
+    "session": "s03",
+    "role": "user",
+    "text": "Just so you know, my project codename is Zephyr.",
+    "ts": 1754074152.132,
+    "label": "plant",
+    "episode_id": "ep_db25414f26b136a759d9",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "project codename",
+      "value": "Zephyr",
+      "cue": "assert",
+      "fact_id": "f_364f12b2343e67f67fdb"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 7,
+     "episodic_rows": 43,
+     "semantic_rows": 15,
+     "semantic_current": 14,
+     "bytes": 61488
+    }
+   },
+   {
+    "i": 43,
+    "session": "s03",
+    "role": "assistant",
+    "text": "Understood.",
+    "ts": 1754074241.841,
+    "label": "reply",
+    "episode_id": "ep_53e5240b77a697563206",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 8,
+     "episodic_rows": 44,
+     "semantic_rows": 15,
+     "semantic_current": 14,
+     "bytes": 62523
+    }
+   },
+   {
+    "i": 44,
+    "session": "s03",
+    "role": "user",
+    "text": "Just so you know, my favorite airline is Calypso Air.",
+    "ts": 1754074268.412,
+    "label": "plant",
+    "episode_id": "ep_593fa3b5da055cf6aadb",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "favorite airline",
+      "value": "Calypso Air",
+      "cue": "assert",
+      "fact_id": "f_f1d6d891074ba0378b90"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 9,
+     "episodic_rows": 45,
+     "semantic_rows": 16,
+     "semantic_current": 15,
+     "bytes": 64651
+    }
+   },
+   {
+    "i": 45,
+    "session": "s03",
+    "role": "assistant",
+    "text": "Noted.",
+    "ts": 1754074322.959,
+    "label": "reply",
+    "episode_id": "ep_16570418fb026897c22c",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 10,
+     "episodic_rows": 46,
+     "semantic_rows": 16,
+     "semantic_current": 15,
+     "bytes": 65681
+    }
+   },
+   {
+    "i": 46,
+    "session": "s03",
+    "role": "user",
+    "text": "One of my hobbies is trail running.",
+    "ts": 1754074407.628,
+    "label": "multi",
+    "episode_id": "ep_cdf081cce2c799ecfce5",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "add_value",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "hobby",
+      "value": "trail running",
+      "cue": "assert",
+      "fact_id": "f_14d79239d967455ccbf0"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 11,
+     "episodic_rows": 47,
+     "semantic_rows": 17,
+     "semantic_current": 16,
+     "bytes": 67782
+    }
+   },
+   {
+    "i": 47,
+    "session": "s03",
+    "role": "assistant",
+    "text": "Understood.",
+    "ts": 1754074474.041,
+    "label": "reply",
+    "episode_id": "ep_be09a4ccc89c9a5d8a6a",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 48,
+     "semantic_rows": 17,
+     "semantic_current": 16,
+     "bytes": 68817
+    }
+   },
+   {
+    "i": 48,
+    "session": "s04",
+    "role": "user",
+    "text": "UPU's account tier is Platinum.",
+    "ts": 1754785406.733,
+    "label": "plant",
+    "episode_id": "ep_fde93d92bfa7a89f45fd",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "Underhill Provisions Union",
+      "mention": "UPU",
+      "resolution": "acronym",
+      "entity_created": false,
+      "attribute": "account tier",
+      "value": "Platinum",
+      "cue": "assert",
+      "fact_id": "f_4f5686415688e176e1c9"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 1,
+     "episodic_rows": 49,
+     "semantic_rows": 18,
+     "semantic_current": 17,
+     "bytes": 70916
+    }
+   },
+   {
+    "i": 49,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Thanks, I have that.",
+    "ts": 1754785441.295,
+    "label": "reply",
+    "episode_id": "ep_0fa2850e79425d844aea",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 2,
+     "episodic_rows": 50,
+     "semantic_rows": 18,
+     "semantic_current": 17,
+     "bytes": 71960
+    }
+   },
+   {
+    "i": 50,
+    "session": "s04",
+    "role": "user",
+    "text": "Mr. Priya Xathos's office location has changed to Turin.",
+    "ts": 1754785518.449,
+    "label": "update",
+    "episode_id": "ep_d85f0f584593c6f9dd8e",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "supersede",
+      "entity": "Priya Xanthos",
+      "mention": "Mr. Priya Xathos",
+      "resolution": "fuzzy",
+      "entity_created": false,
+      "attribute": "office location",
+      "value": "Turin",
+      "cue": "update",
+      "previous_value": "Graz",
+      "previous_status": "superseded",
+      "fact_id": "f_487c5f9d50467b5c10ca"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 3,
+     "episodic_rows": 51,
+     "semantic_rows": 19,
+     "semantic_current": 17,
+     "bytes": 74084
+    }
+   },
+   {
+    "i": 51,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Thanks, I have that.",
+    "ts": 1754785542.821,
+    "label": "reply",
+    "episode_id": "ep_ad5a3046a71f4ffff5b5",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 4,
+     "episodic_rows": 52,
+     "semantic_rows": 19,
+     "semantic_current": 17,
+     "bytes": 75128
+    }
+   },
+   {
+    "i": 52,
+    "session": "s04",
+    "role": "user",
+    "text": "Years ago my favorite airline was Atlas Airlines, long before any of this.",
+    "ts": 1754785591.53,
+    "label": "distractor",
+    "episode_id": "ep_4d8a79a11ad7f52847a6",
+    "extraction": "ok",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 5,
+     "episodic_rows": 53,
+     "semantic_rows": 19,
+     "semantic_current": 17,
+     "bytes": 76226
+    }
+   },
+   {
+    "i": 53,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Thanks, I have that.",
+    "ts": 1754785671.245,
+    "label": "reply",
+    "episode_id": "ep_089b4e42e662c7a0135b",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 6,
+     "episodic_rows": 54,
+     "semantic_rows": 19,
+     "semantic_current": 17,
+     "bytes": 77270
+    }
+   },
+   {
+    "i": 54,
+    "session": "s04",
+    "role": "user",
+    "text": "Just so you know, my employer is Copperfield Energy.",
+    "ts": 1754785692.927,
+    "label": "plant",
+    "episode_id": "ep_3d71fab209040e7a20d3",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "insert",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "employer",
+      "value": "Copperfield Energy",
+      "cue": "assert",
+      "fact_id": "f_3294419e55cb49a28966"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 7,
+     "episodic_rows": 55,
+     "semantic_rows": 20,
+     "semantic_current": 18,
+     "bytes": 79396
+    }
+   },
+   {
+    "i": 55,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Noted.",
+    "ts": 1754785735.577,
+    "label": "reply",
+    "episode_id": "ep_8f68f686bfac4560ec2d",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 8,
+     "episodic_rows": 56,
+     "semantic_rows": 20,
+     "semantic_current": 18,
+     "bytes": 80426
+    }
+   },
+   {
+    "i": 56,
+    "session": "s04",
+    "role": "user",
+    "text": "My project codename is now Wolfram, it used to be Zephyr.",
+    "ts": 1754785807.101,
+    "label": "update",
+    "episode_id": "ep_63001e2e0749da0a06e2",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "supersede",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "project codename",
+      "value": "Wolfram",
+      "cue": "update",
+      "previous_value": "Zephyr",
+      "previous_status": "superseded",
+      "fact_id": "f_dd5a1a6cf785bde61875"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 9,
+     "episodic_rows": 57,
+     "semantic_rows": 21,
+     "semantic_current": 18,
+     "bytes": 82554
+    }
+   },
+   {
+    "i": 57,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Understood.",
+    "ts": 1754785894.716,
+    "label": "reply",
+    "episode_id": "ep_084994276d75d4f08ba2",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 10,
+     "episodic_rows": 58,
+     "semantic_rows": 21,
+     "semantic_current": 18,
+     "bytes": 83589
+    }
+   },
+   {
+    "i": 58,
+    "session": "s04",
+    "role": "user",
+    "text": "As I said, my phone model is Nothing Phone 2.",
+    "ts": 1754785954.938,
+    "label": "contradiction",
+    "episode_id": "ep_d72755a578a538a56942",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "contradiction",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "phone model",
+      "value": "Nothing Phone 2",
+      "cue": "assert",
+      "existing_value": "Redmi Note 13",
+      "fact_id": "f_addd8155a8f918da72c6",
+      "contradiction_id": "c_0b9506fca6724e4557c5"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 11,
+     "episodic_rows": 59,
+     "semantic_rows": 22,
+     "semantic_current": 18,
+     "bytes": 85708
+    }
+   },
+   {
+    "i": 59,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Noted.",
+    "ts": 1754785991.484,
+    "label": "reply",
+    "episode_id": "ep_b1c6f0f9c3758e88f3c9",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 60,
+     "semantic_rows": 22,
+     "semantic_current": 18,
+     "bytes": 86738
+    }
+   },
+   {
+    "i": 60,
+    "session": "s04",
+    "role": "user",
+    "text": "Reminder that my preferred editor is Zed.",
+    "ts": 1754786054.974,
+    "label": "reaffirm",
+    "episode_id": "ep_81be4b3502eb3246d718",
+    "extraction": "ok",
+    "ops": [
+     {
+      "op": "reinforce",
+      "entity": "user",
+      "mention": "self",
+      "resolution": "self",
+      "entity_created": false,
+      "attribute": "preferred editor",
+      "value": "Zed",
+      "cue": "update",
+      "fact_id": "f_88d41a1281c9e4106d4d"
+     }
+    ],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 61,
+     "semantic_rows": 22,
+     "semantic_current": 18,
+     "bytes": 87803
+    }
+   },
+   {
+    "i": 61,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Understood.",
+    "ts": 1754786094.675,
+    "label": "reply",
+    "episode_id": "ep_2eb67c129feaf68c0942",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 62,
+     "semantic_rows": 22,
+     "semantic_current": 18,
+     "bytes": 88838
+    }
+   },
+   {
+    "i": 62,
+    "session": "s04",
+    "role": "user",
+    "text": "For the record, Keiko's home city is Stavanger.",
+    "ts": 1754786171.621,
+    "label": "plant",
+    "episode_id": "ep_4c780e12c4eea03e4d3a",
+    "extraction": "failed",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 63,
+     "semantic_rows": 22,
+     "semantic_current": 18,
+     "bytes": 89909
+    }
+   },
+   {
+    "i": 63,
+    "session": "s04",
+    "role": "assistant",
+    "text": "Okay, saved.",
+    "ts": 1754786230.116,
+    "label": "reply",
+    "episode_id": "ep_9b1a1ad00142acb4d270",
+    "extraction": "skipped",
+    "ops": [],
+    "stores": {
+     "short_term_rows": 12,
+     "episodic_rows": 64,
+     "semantic_rows": 22,
+     "semantic_current": 18,
+     "bytes": 90945
+    }
+   }
+  ],
+  "entities": [
+   {
+    "canonical": "user",
+    "kind": "self",
+    "aliases": [
+     {
+      "alias": "ilse",
+      "normalised": "ilse",
+      "method": "speaker_name"
+     },
+     {
+      "alias": "Ilse Szabo",
+      "normalised": "ilse szabo",
+      "method": "speaker_name"
+     },
+     {
+      "alias": "szabo",
+      "normalised": "szabo",
+      "method": "speaker_name"
+     }
+    ]
+   },
+   {
+    "canonical": "Pendlewick Materials",
+    "kind": "other",
+    "aliases": [
+     {
+      "alias": "Pendlewick Materials",
+      "normalised": "pendlewick materials",
+      "method": "new"
+     }
+    ]
+   },
+   {
+    "canonical": "Dr. Keiko Yilmaz",
+    "kind": "other",
+    "aliases": [
+     {
+      "alias": "Dr. Keiko Yilmaz",
+      "normalised": "keiko yilmaz",
+      "method": "new"
+     }
+    ]
+   },
+   {
+    "canonical": "Priya Xanthos",
+    "kind": "other",
+    "aliases": [
+     {
+      "alias": "Priya Xanthos",
+      "normalised": "priya xanthos",
+      "method": "new"
+     },
+     {
+      "alias": "Mr. Priya Xathos",
+      "normalised": "priya xathos",
+      "method": "fuzzy"
+     }
+    ]
+   },
+   {
+    "canonical": "Underhill Provisions Union",
+    "kind": "other",
+    "aliases": [
+     {
+      "alias": "Underhill Provisions",
+      "normalised": "underhill provisions",
+      "method": "new"
+     },
+     {
+      "alias": "Underhill Provisions Union",
+      "normalised": "underhill provisions union",
+      "method": "token_subset"
+     },
+     {
+      "alias": "UPU",
+      "normalised": "upu",
+      "method": "acronym"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "entity": "user",
+    "attribute": "hobby",
+    "versions": [
+     {
+      "fact_id": "f_84d589232d60cb9f8005",
+      "value": "chess",
+      "status": "current",
+      "valid_from": 1753127083.66,
+      "valid_to": null,
+      "source_turn": 24,
+      "confirmations": 1,
+      "origin": "extraction"
+     },
+     {
+      "fact_id": "f_383c91220827a6bb1bca",
+      "value": "archery",
+      "status": "current",
+      "valid_from": 1753813055.049,
+      "valid_to": null,
+      "source_turn": 34,
+      "confirmations": 1,
+      "origin": "extraction"
+     },
+     {
+      "fact_id": "f_14d79239d967455ccbf0",
+      "value": "trail running",
+      "status": "current",
+      "valid_from": 1754074407.628,
+      "valid_to": null,
+      "source_turn": 46,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "phone model",
+    "versions": [
+     {
+      "fact_id": "f_af1ce25e0d2fc5b75e12",
+      "value": "Redmi Note 13",
+      "status": "current",
+      "valid_from": 1753126685.596,
+      "valid_to": null,
+      "source_turn": 16,
+      "confirmations": 1,
+      "origin": "extraction"
+     },
+     {
+      "fact_id": "f_addd8155a8f918da72c6",
+      "value": "Nothing Phone 2",
+      "status": "contested",
+      "valid_from": 1754785954.938,
+      "valid_to": null,
+      "source_turn": 58,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": [
+     {
+      "existing_value": "Redmi Note 13",
+      "incoming_value": "Nothing Phone 2",
+      "status": "open",
+      "resolution": null,
+      "occurrences": 1,
+      "turn": 58
+     }
+    ]
+   },
+   {
+    "entity": "Priya Xanthos",
+    "attribute": "office location",
+    "versions": [
+     {
+      "fact_id": "f_743a7e23b6dc0b407c48",
+      "value": "Graz",
+      "status": "superseded",
+      "valid_from": 1754073922.448,
+      "valid_to": 1754785518.449,
+      "source_turn": 36,
+      "confirmations": 1,
+      "origin": "extraction"
+     },
+     {
+      "fact_id": "f_487c5f9d50467b5c10ca",
+      "value": "Turin",
+      "status": "current",
+      "valid_from": 1754785518.449,
+      "valid_to": null,
+      "source_turn": 50,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "preferred editor",
+    "versions": [
+     {
+      "fact_id": "f_8f8c539414cd7da29d09",
+      "value": "TextMate",
+      "status": "retracted",
+      "valid_from": 1751958093.661,
+      "valid_to": 1753812628.578,
+      "source_turn": 6,
+      "confirmations": 1,
+      "origin": "extraction"
+     },
+     {
+      "fact_id": "f_88d41a1281c9e4106d4d",
+      "value": "Zed",
+      "status": "current",
+      "valid_from": 1753812628.578,
+      "valid_to": null,
+      "source_turn": 26,
+      "confirmations": 2,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "project codename",
+    "versions": [
+     {
+      "fact_id": "f_364f12b2343e67f67fdb",
+      "value": "Zephyr",
+      "status": "superseded",
+      "valid_from": 1754074152.132,
+      "valid_to": 1754785807.101,
+      "source_turn": 42,
+      "confirmations": 1,
+      "origin": "extraction"
+     },
+     {
+      "fact_id": "f_dd5a1a6cf785bde61875",
+      "value": "Wolfram",
+      "status": "current",
+      "valid_from": 1754785807.101,
+      "valid_to": null,
+      "source_turn": 56,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Dr. Keiko Yilmaz",
+    "attribute": "role",
+    "versions": [
+     {
+      "fact_id": "f_48743335393725d2bdd5",
+      "value": "staff engineer",
+      "status": "current",
+      "valid_from": 1753126976.476,
+      "valid_to": null,
+      "source_turn": 22,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Pendlewick Materials",
+    "attribute": "headquarters",
+    "versions": [
+     {
+      "fact_id": "f_f626c6f831244a921139",
+      "value": "Leeds",
+      "status": "current",
+      "valid_from": 1751957858.809,
+      "valid_to": null,
+      "source_turn": 2,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Pendlewick Materials",
+    "attribute": "primary contact",
+    "versions": [
+     {
+      "fact_id": "f_440178592484e552e2fb",
+      "value": "Idris Mensah",
+      "status": "current",
+      "valid_from": 1751958194.327,
+      "valid_to": null,
+      "source_turn": 8,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Priya Xanthos",
+    "attribute": "preferred editor",
+    "versions": [
+     {
+      "fact_id": "f_f24444629997eb63ab5e",
+      "value": "Vim",
+      "status": "current",
+      "valid_from": 1753812715.064,
+      "valid_to": null,
+      "source_turn": 28,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Underhill Provisions Union",
+    "attribute": "account tier",
+    "versions": [
+     {
+      "fact_id": "f_4f5686415688e176e1c9",
+      "value": "Platinum",
+      "status": "current",
+      "valid_from": 1754785406.733,
+      "valid_to": null,
+      "source_turn": 48,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Underhill Provisions Union",
+    "attribute": "primary contact",
+    "versions": [
+     {
+      "fact_id": "f_41df7c3ac3e79a990973",
+      "value": "Farid Haddad",
+      "status": "current",
+      "valid_from": 1754074002.506,
+      "valid_to": null,
+      "source_turn": 38,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "Underhill Provisions Union",
+    "attribute": "renewal month",
+    "versions": [
+     {
+      "fact_id": "f_05739ef79e5d9f8e68a3",
+      "value": "December",
+      "status": "current",
+      "valid_from": 1753812807.656,
+      "valid_to": null,
+      "source_turn": 30,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "badge code",
+    "versions": [
+     {
+      "fact_id": "f_35649a91fa5ade59285a",
+      "value": "BDG-8B5FB7",
+      "status": "current",
+      "valid_from": 1751958469.937,
+      "valid_to": null,
+      "source_turn": 12,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "car model",
+    "versions": [
+     {
+      "fact_id": "f_8fecf5bb12e8aab2c8d4",
+      "value": "Mazda CX-5",
+      "status": "current",
+      "valid_from": 1753126551.122,
+      "valid_to": null,
+      "source_turn": 14,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "employer",
+    "versions": [
+     {
+      "fact_id": "f_3294419e55cb49a28966",
+      "value": "Copperfield Energy",
+      "status": "current",
+      "valid_from": 1754785692.927,
+      "valid_to": null,
+      "source_turn": 54,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   },
+   {
+    "entity": "user",
+    "attribute": "favorite airline",
+    "versions": [
+     {
+      "fact_id": "f_f1d6d891074ba0378b90",
+      "value": "Calypso Air",
+      "status": "current",
+      "valid_from": 1754074268.412,
+      "valid_to": null,
+      "source_turn": 44,
+      "confirmations": 1,
+      "origin": "extraction"
+     }
+    ],
+    "contradictions": []
+   }
+  ],
+  "questions": [
+   {
+    "qid": "t40-u00-q0",
+    "type": "recall",
+    "query": "Remind me, what is my employer?",
+    "expected": "Copperfield Energy",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 10,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.766413,
+       "breakdown": {
+        "relevance": 0.72,
+        "cosine": 0.6,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.396,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.67338,
+       "breakdown": {
+        "relevance": 0.5509,
+        "cosine": 0.3584,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.303,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.657421,
+       "breakdown": {
+        "relevance": 0.4991,
+        "cosine": 0.2844,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2745,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: archery",
+       "status": "current",
+       "score": 0.61636,
+       "breakdown": {
+        "relevance": 0.5286,
+        "cosine": 0.3265,
+        "entity_match": 1.0,
+        "recency": 0.7533,
+        "importance": 0.7,
+        "age_days": 12.26,
+        "weighted": {
+         "relevance": 0.2907,
+         "recency": 0.1507,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 34,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: trail running",
+       "status": "current",
+       "score": 0.609168,
+       "breakdown": {
+        "relevance": 0.4957,
+        "cosine": 0.2795,
+        "entity_match": 1.0,
+        "recency": 0.8078,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.2726,
+         "recency": 0.1616,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 46,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Just so you know, my employer is Copperfield Energy.",
+       "score": 0.5289
+      },
+      {
+       "text": "Just so you know, my project codename is Zephyr.",
+       "score": 0.3214
+      },
+      {
+       "text": "My project codename is now Wolfram, it used to be Zephyr.",
+       "score": 0.2975
+      },
+      {
+       "text": "One of my hobbies is archery.",
+       "score": 0.2838
+      },
+      {
+       "text": "One of my hobbies is chess.",
+       "score": 0.2799
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": true,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q1",
+    "type": "recall",
+    "query": "Remind me, what is my car model?",
+    "expected": "Mazda CX-5",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 50,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's car model: Mazda CX-5",
+       "status": "current",
+       "score": 0.730143,
+       "breakdown": {
+        "relevance": 0.7814,
+        "cosine": 0.6877,
+        "entity_match": 1.0,
+        "recency": 0.6269,
+        "importance": 0.7,
+        "age_days": 20.21,
+        "weighted": {
+         "relevance": 0.4298,
+         "recency": 0.1254,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 14,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.648568,
+       "breakdown": {
+        "relevance": 0.5057,
+        "cosine": 0.2939,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2782,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.639749,
+       "breakdown": {
+        "relevance": 0.467,
+        "cosine": 0.2385,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2568,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.632441,
+       "breakdown": {
+        "relevance": 0.4764,
+        "cosine": 0.252,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.262,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's phone model: Redmi Note 13",
+       "status": "current",
+       "score": 0.620278,
+       "breakdown": {
+        "relevance": 0.5816,
+        "cosine": 0.4023,
+        "entity_match": 1.0,
+        "recency": 0.6269,
+        "importance": 0.7,
+        "age_days": 20.21,
+        "weighted": {
+         "relevance": 0.3199,
+         "recency": 0.1254,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 16,
+       "open_contradictions": 1
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "My car model is Mazda CX-5.",
+       "score": 0.6877
+      },
+      {
+       "text": "My phone model is Redmi Note 13.",
+       "score": 0.4023
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2.",
+       "score": 0.312
+      },
+      {
+       "text": "My badge code is BDG-8B5FB7.",
+       "score": 0.2852
+      },
+      {
+       "text": "Just so you know, my project codename is Zephyr.",
+       "score": 0.268
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q2",
+    "type": "current",
+    "query": "What is my project codename?",
+    "expected": "Wolfram",
+    "stale": [
+     "Zephyr"
+    ],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 8,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.870826,
+       "breakdown": {
+        "relevance": 0.9098,
+        "cosine": 0.8712,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.5004,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.659767,
+       "breakdown": {
+        "relevance": 0.5034,
+        "cosine": 0.2905,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2768,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.654273,
+       "breakdown": {
+        "relevance": 0.5161,
+        "cosine": 0.3087,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.2839,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: archery",
+       "status": "current",
+       "score": 0.62607,
+       "breakdown": {
+        "relevance": 0.5462,
+        "cosine": 0.3517,
+        "entity_match": 1.0,
+        "recency": 0.7533,
+        "importance": 0.7,
+        "age_days": 12.26,
+        "weighted": {
+         "relevance": 0.3004,
+         "recency": 0.1507,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 34,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's favorite airline: Calypso Air",
+       "status": "current",
+       "score": 0.616274,
+       "breakdown": {
+        "relevance": 0.5086,
+        "cosine": 0.298,
+        "entity_match": 1.0,
+        "recency": 0.8078,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.2797,
+         "recency": 0.1616,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 44,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": false,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "stale",
+     "results": [
+      {
+       "text": "Just so you know, my project codename is Zephyr.",
+       "score": 0.7904
+      },
+      {
+       "text": "My project codename is now Wolfram, it used to be Zephyr.",
+       "score": 0.7232
+      },
+      {
+       "text": "One of my hobbies is archery.",
+       "score": 0.3057
+      },
+      {
+       "text": "One of my hobbies is chess.",
+       "score": 0.2829
+      },
+      {
+       "text": "Just so you know, my employer is Copperfield Energy.",
+       "score": 0.2722
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": true,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q3",
+    "type": "as_of",
+    "query": "What was my project codename at that time?",
+    "expected": "Zephyr",
+    "stale": [
+     "Wolfram"
+    ],
+    "as_of": 1754429979.616,
+    "now": 1754872630.116,
+    "distance_turns": 22,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 64,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's project codename: Zephyr",
+       "status": "superseded",
+       "score": 0.817956,
+       "breakdown": {
+        "relevance": 0.8384,
+        "cosine": 0.7691,
+        "entity_match": 1.0,
+        "recency": 0.9092,
+        "importance": 0.7,
+        "age_days": 4.12,
+        "weighted": {
+         "relevance": 0.4611,
+         "recency": 0.1818,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 42,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: archery",
+       "status": "current",
+       "score": 0.629048,
+       "breakdown": {
+        "relevance": 0.5172,
+        "cosine": 0.3103,
+        "entity_match": 1.0,
+        "recency": 0.8479,
+        "importance": 0.7,
+        "age_days": 7.14,
+        "weighted": {
+         "relevance": 0.2845,
+         "recency": 0.1696,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 34,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's favorite airline: Calypso Air",
+       "status": "current",
+       "score": 0.62306,
+       "breakdown": {
+        "relevance": 0.484,
+        "cosine": 0.2629,
+        "entity_match": 1.0,
+        "recency": 0.9093,
+        "importance": 0.7,
+        "age_days": 4.12,
+        "weighted": {
+         "relevance": 0.2662,
+         "recency": 0.1819,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 44,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.620732,
+       "breakdown": {
+        "relevance": 0.4794,
+        "cosine": 0.2563,
+        "entity_match": 1.0,
+        "recency": 0.8478,
+        "importance": 0.75,
+        "age_days": 7.15,
+        "weighted": {
+         "relevance": 0.2637,
+         "recency": 0.1696,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: trail running",
+       "status": "current",
+       "score": 0.615647,
+       "breakdown": {
+        "relevance": 0.4705,
+        "cosine": 0.2436,
+        "entity_match": 1.0,
+        "recency": 0.9093,
+        "importance": 0.7,
+        "age_days": 4.12,
+        "weighted": {
+         "relevance": 0.2588,
+         "recency": 0.1819,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 46,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Just so you know, my project codename is Zephyr.",
+       "score": 0.6973
+      },
+      {
+       "text": "My project codename is now Wolfram, it used to be Zephyr.",
+       "score": 0.638
+      },
+      {
+       "text": "One of my hobbies is archery.",
+       "score": 0.2697
+      },
+      {
+       "text": "One of my hobbies is chess.",
+       "score": 0.2495
+      },
+      {
+       "text": "Just so you know, my employer is Copperfield Energy.",
+       "score": 0.2401
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": true,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q4",
+    "type": "recall",
+    "query": "What is my favorite airline?",
+    "expected": "Calypso Air",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 20,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's favorite airline: Calypso Air",
+       "status": "current",
+       "score": 0.787946,
+       "breakdown": {
+        "relevance": 0.8207,
+        "cosine": 0.7439,
+        "entity_match": 1.0,
+        "recency": 0.8078,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.4514,
+         "recency": 0.1616,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 44,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.667109,
+       "breakdown": {
+        "relevance": 0.5395,
+        "cosine": 0.3421,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2967,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.644108,
+       "breakdown": {
+        "relevance": 0.4749,
+        "cosine": 0.2498,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2612,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.637047,
+       "breakdown": {
+        "relevance": 0.4848,
+        "cosine": 0.264,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.2666,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: archery",
+       "status": "current",
+       "score": 0.598646,
+       "breakdown": {
+        "relevance": 0.4964,
+        "cosine": 0.2805,
+        "entity_match": 1.0,
+        "recency": 0.7533,
+        "importance": 0.7,
+        "age_days": 12.26,
+        "weighted": {
+         "relevance": 0.273,
+         "recency": 0.1507,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 34,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Just so you know, my favorite airline is Calypso Air.",
+       "score": 0.6762
+      },
+      {
+       "text": "Years ago my favorite airline was Atlas Airlines, long before any of this.",
+       "score": 0.5218
+      },
+      {
+       "text": "Just so you know, my project codename is Zephyr.",
+       "score": 0.3119
+      },
+      {
+       "text": "My project codename is now Wolfram, it used to be Zephyr.",
+       "score": 0.284
+      },
+      {
+       "text": "One of my hobbies is chess.",
+       "score": 0.246
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q5",
+    "type": "current",
+    "query": "What is my preferred editor?",
+    "expected": "Zed",
+    "stale": [
+     "TextMate"
+    ],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 4,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.882297,
+       "breakdown": {
+        "relevance": 0.908,
+        "cosine": 0.8685,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.4994,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Reminder that my preferred editor is Zed.",
+       "status": "active",
+       "score": 0.806557,
+       "breakdown": {
+        "relevance": 0.8384,
+        "cosine": 0.7692,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.6,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.4611,
+         "recency": 0.1954,
+         "importance": 0.15
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 60,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.64886,
+       "breakdown": {
+        "relevance": 0.5063,
+        "cosine": 0.2947,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2784,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.629553,
+       "breakdown": {
+        "relevance": 0.4712,
+        "cosine": 0.2445,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.2591,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's hobby: archery",
+       "status": "current",
+       "score": 0.590684,
+       "breakdown": {
+        "relevance": 0.4819,
+        "cosine": 0.2598,
+        "entity_match": 1.0,
+        "recency": 0.7533,
+        "importance": 0.7,
+        "age_days": 12.26,
+        "weighted": {
+         "relevance": 0.265,
+         "recency": 0.1507,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 34,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Reminder that my preferred editor is Zed.",
+       "score": 0.7692
+      },
+      {
+       "text": "For the record, my preferred editor is TextMate.",
+       "score": 0.7595
+      },
+      {
+       "text": "Actually, my preferred editor is Zed, not TextMate.",
+       "score": 0.6288
+      },
+      {
+       "text": "Understood, Priya Xanthos's preferred editor is Vim.",
+       "score": 0.4853
+      },
+      {
+       "text": "Note that Priya Xanthos's preferred editor is Vim.",
+       "score": 0.4832
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q6",
+    "type": "contested",
+    "query": "Remind me, what is my phone model?",
+    "expected": "Redmi Note 13",
+    "stale": [
+     "Nothing Phone 2"
+    ],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 48,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's phone model: Redmi Note 13",
+       "status": "current",
+       "score": 0.735975,
+       "breakdown": {
+        "relevance": 0.792,
+        "cosine": 0.7028,
+        "entity_match": 1.0,
+        "recency": 0.6269,
+        "importance": 0.7,
+        "age_days": 20.21,
+        "weighted": {
+         "relevance": 0.4356,
+         "recency": 0.1254,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 16,
+       "open_contradictions": 1
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.638352,
+       "breakdown": {
+        "relevance": 0.4644,
+        "cosine": 0.2349,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2554,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.634464,
+       "breakdown": {
+        "relevance": 0.4801,
+        "cosine": 0.2573,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2641,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.630965,
+       "breakdown": {
+        "relevance": 0.4737,
+        "cosine": 0.2482,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.2606,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's car model: Mazda CX-5",
+       "status": "current",
+       "score": 0.615557,
+       "breakdown": {
+        "relevance": 0.573,
+        "cosine": 0.3901,
+        "entity_match": 1.0,
+        "recency": 0.6269,
+        "importance": 0.7,
+        "age_days": 20.21,
+        "weighted": {
+         "relevance": 0.3152,
+         "recency": 0.1254,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 14,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": false,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "stale",
+     "results": [
+      {
+       "text": "As I said, my phone model is Nothing Phone 2.",
+       "score": 0.7078
+      },
+      {
+       "text": "My phone model is Redmi Note 13.",
+       "score": 0.7028
+      },
+      {
+       "text": "My car model is Mazda CX-5.",
+       "score": 0.3901
+      },
+      {
+       "text": "A podcast guest said their phone model was Galaxy S24 for years.",
+       "score": 0.3848
+      },
+      {
+       "text": "My badge code is BDG-8B5FB7.",
+       "score": 0.3121
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "stale",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q7",
+    "type": "recall",
+    "query": "What is Dr. Keiko Yilmaz's home city?",
+    "expected": "Stavanger",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 2,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": false,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_a3d552cfb5e382a26446",
+       "canonical": "Dr. Keiko Yilmaz",
+       "matched": "keiko yilmaz",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Dr. Keiko Yilmaz's role: staff engineer",
+       "status": "current",
+       "score": 0.667266,
+       "breakdown": {
+        "relevance": 0.667,
+        "cosine": 0.5243,
+        "entity_match": 1.0,
+        "recency": 0.627,
+        "importance": 0.7,
+        "age_days": 20.2,
+        "weighted": {
+         "relevance": 0.3669,
+         "recency": 0.1254,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 22,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "For the record, Keiko's home city is Stavanger.",
+       "status": "active",
+       "score": 0.473709,
+       "breakdown": {
+        "relevance": 0.3696,
+        "cosine": 0.528,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.3,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2033,
+         "recency": 0.1954,
+         "importance": 0.075
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 62,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.389581,
+       "breakdown": {
+        "relevance": 0.0121,
+        "cosine": 0.0173,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0067,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.371844,
+       "breakdown": {
+        "relevance": 0.0026,
+        "cosine": 0.0037,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0014,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.370404,
+       "breakdown": {
+        "relevance": 0.0,
+        "cosine": 0.0,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.0,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "For the record, Keiko's home city is Stavanger.",
+       "score": 0.528
+      },
+      {
+       "text": "Dr. Keiko Yilmaz's role is staff engineer.",
+       "score": 0.5243
+      },
+      {
+       "text": "Understood, Keiko Yilmaz's role is staff engineer.",
+       "score": 0.3275
+      },
+      {
+       "text": "Sort by sender, archive anything older than a month, and unsubscribe as you go.",
+       "score": 0.1036
+      },
+      {
+       "text": "Note that Priya Xanthos's preferred editor is Vim.",
+       "score": 0.0892
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q8",
+    "type": "recall",
+    "query": "What is Yilmaz's role?",
+    "expected": "staff engineer",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 41,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_a3d552cfb5e382a26446",
+       "canonical": "Dr. Keiko Yilmaz",
+       "matched": "Yilmaz",
+       "method": "token_subset"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Dr. Keiko Yilmaz's role: staff engineer",
+       "status": "current",
+       "score": 0.682001,
+       "breakdown": {
+        "relevance": 0.6938,
+        "cosine": 0.5626,
+        "entity_match": 1.0,
+        "recency": 0.627,
+        "importance": 0.7,
+        "age_days": 20.2,
+        "weighted": {
+         "relevance": 0.3816,
+         "recency": 0.1254,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 22,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.38541,
+       "breakdown": {
+        "relevance": 0.0045,
+        "cosine": 0.0065,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0025,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Understood, Keiko Yilmaz's role is staff engineer.",
+       "status": "active",
+       "score": 0.382977,
+       "breakdown": {
+        "relevance": 0.3774,
+        "cosine": 0.5392,
+        "entity_match": 0.0,
+        "recency": 0.627,
+        "importance": 0.2,
+        "age_days": 20.2,
+        "weighted": {
+         "relevance": 0.2076,
+         "recency": 0.1254,
+         "importance": 0.05
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 23,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's account tier: Platinum",
+       "status": "current",
+       "score": 0.372865,
+       "breakdown": {
+        "relevance": 0.0045,
+        "cosine": 0.0064,
+        "entity_match": 0.0,
+        "recency": 0.9769,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.0025,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 48,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.372731,
+       "breakdown": {
+        "relevance": 0.0042,
+        "cosine": 0.006,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0023,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Dr. Keiko Yilmaz's role is staff engineer.",
+       "score": 0.5626
+      },
+      {
+       "text": "Understood, Keiko Yilmaz's role is staff engineer.",
+       "score": 0.5392
+      },
+      {
+       "text": "Note that Pendlewick Materials's primary contact is Idris Mensah.",
+       "score": 0.0615
+      },
+      {
+       "text": "Pendlewick Materials's headquarters is Leeds.",
+       "score": 0.041
+      },
+      {
+       "text": "How should I prepare for a performance review?",
+       "score": 0.0373
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q9",
+    "type": "current",
+    "query": "Remind me, what is Mr. Xanthos's office location?",
+    "expected": "Turin",
+    "stale": [
+     "Graz"
+    ],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 14,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_b054b1d5470062b880b3",
+       "canonical": "Priya Xanthos",
+       "matched": "Mr. Xanthos",
+       "method": "token_subset"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Priya Xanthos's office location: Turin",
+       "status": "current",
+       "score": 0.75331,
+       "breakdown": {
+        "relevance": 0.6962,
+        "cosine": 0.566,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.3829,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 50,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Note that Priya Xanthos's preferred editor is Vim.",
+       "status": "active",
+       "score": 0.583828,
+       "breakdown": {
+        "relevance": 0.5149,
+        "cosine": 0.307,
+        "entity_match": 1.0,
+        "recency": 0.7532,
+        "importance": 0.6,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.2832,
+         "recency": 0.1506,
+         "importance": 0.15
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 28,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Priya Xanthos's preferred editor: Vim",
+       "status": "current",
+       "score": 0.579387,
+       "breakdown": {
+        "relevance": 0.4614,
+        "cosine": 0.2305,
+        "entity_match": 1.0,
+        "recency": 0.7532,
+        "importance": 0.7,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.2537,
+         "recency": 0.1506,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 28,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Understood, Priya Xanthos's office location is Graz.",
+       "status": "active",
+       "score": 0.476765,
+       "breakdown": {
+        "relevance": 0.4822,
+        "cosine": 0.6889,
+        "entity_match": 0.0,
+        "recency": 0.8077,
+        "importance": 0.2,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.2652,
+         "recency": 0.1615,
+         "importance": 0.05
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 37,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.39028,
+       "breakdown": {
+        "relevance": 0.0134,
+        "cosine": 0.0191,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0074,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": false,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "stale",
+     "results": [
+      {
+       "text": "Mr. Priya Xanthos's office location is Graz.",
+       "score": 0.837
+      },
+      {
+       "text": "Understood, Priya Xanthos's office location is Graz.",
+       "score": 0.6889
+      },
+      {
+       "text": "Mr. Priya Xathos's office location has changed to Turin.",
+       "score": 0.4804
+      },
+      {
+       "text": "Note that Priya Xanthos's preferred editor is Vim.",
+       "score": 0.307
+      },
+      {
+       "text": "Understood, Priya Xanthos's preferred editor is Vim.",
+       "score": 0.2094
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q10",
+    "type": "recall",
+    "query": "Remind me, what is Mr. Priya Xanthos's preferred editor?",
+    "expected": "Vim",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 35,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_b054b1d5470062b880b3",
+       "canonical": "Priya Xanthos",
+       "matched": "priya xanthos",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Priya Xanthos's preferred editor: Vim",
+       "status": "current",
+       "score": 0.804968,
+       "breakdown": {
+        "relevance": 0.8715,
+        "cosine": 0.8164,
+        "entity_match": 1.0,
+        "recency": 0.7532,
+        "importance": 0.7,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.4793,
+         "recency": 0.1506,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 28,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Priya Xanthos's office location: Turin",
+       "status": "current",
+       "score": 0.673402,
+       "breakdown": {
+        "relevance": 0.5509,
+        "cosine": 0.3585,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.303,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 50,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.555648,
+       "breakdown": {
+        "relevance": 0.314,
+        "cosine": 0.4486,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.1727,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Reminder that my preferred editor is Zed.",
+       "status": "active",
+       "score": 0.498815,
+       "breakdown": {
+        "relevance": 0.2789,
+        "cosine": 0.3984,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.6,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.1534,
+         "recency": 0.1954,
+         "importance": 0.15
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 60,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Understood, Priya Xanthos's preferred editor is Vim.",
+       "status": "active",
+       "score": 0.486139,
+       "breakdown": {
+        "relevance": 0.5191,
+        "cosine": 0.7416,
+        "entity_match": 0.0,
+        "recency": 0.7532,
+        "importance": 0.2,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.2855,
+         "recency": 0.1506,
+         "importance": 0.05
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 29,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Note that Priya Xanthos's preferred editor is Vim.",
+       "score": 0.7582
+      },
+      {
+       "text": "Understood, Priya Xanthos's preferred editor is Vim.",
+       "score": 0.7416
+      },
+      {
+       "text": "Mr. Priya Xanthos's office location is Graz.",
+       "score": 0.5981
+      },
+      {
+       "text": "Understood, Priya Xanthos's office location is Graz.",
+       "score": 0.4393
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed.",
+       "score": 0.3984
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q11",
+    "type": "recall",
+    "query": "Remind me, what is Pendlewick Materials Collective's primary contact?",
+    "expected": "Idris Mensah",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 56,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_d504d52865be91b1a0f0",
+       "canonical": "Pendlewick Materials",
+       "matched": "pendlewick materials",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Pendlewick Materials's primary contact: Idris Mensah",
+       "status": "current",
+       "score": 0.697826,
+       "breakdown": {
+        "relevance": 0.7838,
+        "cosine": 0.6911,
+        "entity_match": 1.0,
+        "recency": 0.4587,
+        "importance": 0.7,
+        "age_days": 33.73,
+        "weighted": {
+         "relevance": 0.4311,
+         "recency": 0.0917,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 8,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Pendlewick Materials's headquarters: Leeds",
+       "status": "current",
+       "score": 0.598384,
+       "breakdown": {
+        "relevance": 0.603,
+        "cosine": 0.4329,
+        "entity_match": 1.0,
+        "recency": 0.4587,
+        "importance": 0.7,
+        "age_days": 33.74,
+        "weighted": {
+         "relevance": 0.3317,
+         "recency": 0.0917,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 2,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's primary contact: Farid Haddad",
+       "status": "current",
+       "score": 0.445231,
+       "breakdown": {
+        "relevance": 0.1976,
+        "cosine": 0.2823,
+        "entity_match": 0.0,
+        "recency": 0.8077,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.1087,
+         "recency": 0.1615,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 38,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.387066,
+       "breakdown": {
+        "relevance": 0.0303,
+        "cosine": 0.0433,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.0167,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.384368,
+       "breakdown": {
+        "relevance": 0.0026,
+        "cosine": 0.0038,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0014,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Note that Pendlewick Materials's primary contact is Idris Mensah.",
+       "score": 0.6531
+      },
+      {
+       "text": "Understood, Pendlewick Materials Collective's headquarters is Leeds.",
+       "score": 0.4633
+      },
+      {
+       "text": "Pendlewick Materials's headquarters is Leeds.",
+       "score": 0.4329
+      },
+      {
+       "text": "For the record, Underhill Provisions Union's primary contact is Farid Haddad.",
+       "score": 0.2672
+      },
+      {
+       "text": "My badge code is BDG-8B5FB7.",
+       "score": 0.0903
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q12",
+    "type": "recall",
+    "query": "What is Pendlewick Materials Collective Inc.'s headquarters?",
+    "expected": "Leeds",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 61,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_d504d52865be91b1a0f0",
+       "canonical": "Pendlewick Materials",
+       "matched": "pendlewick materials",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Pendlewick Materials's headquarters: Leeds",
+       "status": "current",
+       "score": 0.677699,
+       "breakdown": {
+        "relevance": 0.7472,
+        "cosine": 0.6389,
+        "entity_match": 1.0,
+        "recency": 0.4587,
+        "importance": 0.7,
+        "age_days": 33.74,
+        "weighted": {
+         "relevance": 0.411,
+         "recency": 0.0917,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 2,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Pendlewick Materials's primary contact: Idris Mensah",
+       "status": "current",
+       "score": 0.570724,
+       "breakdown": {
+        "relevance": 0.5527,
+        "cosine": 0.361,
+        "entity_match": 1.0,
+        "recency": 0.4587,
+        "importance": 0.7,
+        "age_days": 33.73,
+        "weighted": {
+         "relevance": 0.304,
+         "recency": 0.0917,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 8,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.411978,
+       "breakdown": {
+        "relevance": 0.0756,
+        "cosine": 0.108,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.0416,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Understood, Pendlewick Materials Collective's headquarters is Leeds.",
+       "status": "active",
+       "score": 0.393799,
+       "breakdown": {
+        "relevance": 0.4583,
+        "cosine": 0.6547,
+        "entity_match": 0.0,
+        "recency": 0.4587,
+        "importance": 0.2,
+        "age_days": 33.74,
+        "weighted": {
+         "relevance": 0.2521,
+         "recency": 0.0917,
+         "importance": 0.05
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 3,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.382923,
+       "breakdown": {
+        "relevance": 0.0,
+        "cosine": 0.0,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Understood, Pendlewick Materials Collective's headquarters is Leeds.",
+       "score": 0.6547
+      },
+      {
+       "text": "Pendlewick Materials's headquarters is Leeds.",
+       "score": 0.6389
+      },
+      {
+       "text": "Note that Pendlewick Materials's primary contact is Idris Mensah.",
+       "score": 0.3318
+      },
+      {
+       "text": "Okay, saved.",
+       "score": 0.1764
+      },
+      {
+       "text": "Okay, saved.",
+       "score": 0.1764
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q13",
+    "type": "recall",
+    "query": "What is Underhill Provisions Union LLC's account tier?",
+    "expected": "Platinum",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 16,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_5ef4ad9f2ff93e73c6a9",
+       "canonical": "Underhill Provisions Union",
+       "matched": "underhill provisions",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's account tier: Platinum",
+       "status": "current",
+       "score": 0.681523,
+       "breakdown": {
+        "relevance": 0.5657,
+        "cosine": 0.3796,
+        "entity_match": 1.0,
+        "recency": 0.9769,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.3111,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 48,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's primary contact: Farid Haddad",
+       "status": "current",
+       "score": 0.673803,
+       "breakdown": {
+        "relevance": 0.6132,
+        "cosine": 0.4474,
+        "entity_match": 1.0,
+        "recency": 0.8077,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.3373,
+         "recency": 0.1615,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 38,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's renewal month: December",
+       "status": "current",
+       "score": 0.616225,
+       "breakdown": {
+        "relevance": 0.5283,
+        "cosine": 0.3262,
+        "entity_match": 1.0,
+        "recency": 0.7532,
+        "importance": 0.7,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.2906,
+         "recency": 0.1506,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 30,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.388791,
+       "breakdown": {
+        "relevance": 0.0334,
+        "cosine": 0.0477,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0184,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.384308,
+       "breakdown": {
+        "relevance": 0.0025,
+        "cosine": 0.0036,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0014,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": false,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "For the record, Underhill Provisions Union's primary contact is Farid Haddad.",
+       "score": 0.415
+      },
+      {
+       "text": "UPU's account tier is Platinum.",
+       "score": 0.3796
+      },
+      {
+       "text": "Underhill Provisions's renewal month is December.",
+       "score": 0.3262
+      },
+      {
+       "text": "I read an article about how people choose a account tier; one person there picked Premier.",
+       "score": 0.2887
+      },
+      {
+       "text": "How should I prepare for a performance review?",
+       "score": 0.2111
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "correct",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q14",
+    "type": "recall",
+    "query": "Remind me, what is Underhill Provisions's primary contact?",
+    "expected": "Farid Haddad",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 26,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_5ef4ad9f2ff93e73c6a9",
+       "canonical": "Underhill Provisions Union",
+       "matched": "underhill provisions",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's primary contact: Farid Haddad",
+       "status": "current",
+       "score": 0.776577,
+       "breakdown": {
+        "relevance": 0.8001,
+        "cosine": 0.7144,
+        "entity_match": 1.0,
+        "recency": 0.8077,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.44,
+         "recency": 0.1615,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 38,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's renewal month: December",
+       "status": "current",
+       "score": 0.656073,
+       "breakdown": {
+        "relevance": 0.6008,
+        "cosine": 0.4297,
+        "entity_match": 1.0,
+        "recency": 0.7532,
+        "importance": 0.7,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.3304,
+         "recency": 0.1506,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 30,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's account tier: Platinum",
+       "status": "current",
+       "score": 0.537067,
+       "breakdown": {
+        "relevance": 0.3031,
+        "cosine": 0.0044,
+        "entity_match": 1.0,
+        "recency": 0.9769,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.1667,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 48,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Pendlewick Materials's primary contact: Idris Mensah",
+       "status": "current",
+       "score": 0.414647,
+       "breakdown": {
+        "relevance": 0.2689,
+        "cosine": 0.3842,
+        "entity_match": 0.0,
+        "recency": 0.4587,
+        "importance": 0.7,
+        "age_days": 33.73,
+        "weighted": {
+         "relevance": 0.1479,
+         "recency": 0.0917,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 8,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.386294,
+       "breakdown": {
+        "relevance": 0.0061,
+        "cosine": 0.0088,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0034,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "For the record, Underhill Provisions Union's primary contact is Farid Haddad.",
+       "score": 0.6658
+      },
+      {
+       "text": "Underhill Provisions's renewal month is December.",
+       "score": 0.4297
+      },
+      {
+       "text": "Note that Pendlewick Materials's primary contact is Idris Mensah.",
+       "score": 0.3739
+      },
+      {
+       "text": "I read an article about how people choose a account tier; one person there picked Premier.",
+       "score": 0.2074
+      },
+      {
+       "text": "Understood, Pendlewick Materials Collective's headquarters is Leeds.",
+       "score": 0.0608
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q15",
+    "type": "recall",
+    "query": "Remind me, what is Underhill Provisions Union LLC's renewal month?",
+    "expected": "December",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 34,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_5ef4ad9f2ff93e73c6a9",
+       "canonical": "Underhill Provisions Union",
+       "matched": "underhill provisions",
+       "method": "exact_alias"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's renewal month: December",
+       "status": "current",
+       "score": 0.749208,
+       "breakdown": {
+        "relevance": 0.7701,
+        "cosine": 0.6716,
+        "entity_match": 1.0,
+        "recency": 0.7532,
+        "importance": 0.7,
+        "age_days": 12.27,
+        "weighted": {
+         "relevance": 0.4236,
+         "recency": 0.1506,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 30,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's primary contact: Farid Haddad",
+       "status": "current",
+       "score": 0.676137,
+       "breakdown": {
+        "relevance": 0.6174,
+        "cosine": 0.4535,
+        "entity_match": 1.0,
+        "recency": 0.8077,
+        "importance": 0.7,
+        "age_days": 9.24,
+        "weighted": {
+         "relevance": 0.3396,
+         "recency": 0.1615,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 38,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "Underhill Provisions Union's account tier: Platinum",
+       "status": "current",
+       "score": 0.538103,
+       "breakdown": {
+        "relevance": 0.3049,
+        "cosine": 0.007,
+        "entity_match": 1.0,
+        "recency": 0.9769,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.1677,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 48,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.389774,
+       "breakdown": {
+        "relevance": 0.0352,
+        "cosine": 0.0503,
+        "entity_match": 0.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0194,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.385649,
+       "breakdown": {
+        "relevance": 0.005,
+        "cosine": 0.0071,
+        "entity_match": 0.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.0027,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "Underhill Provisions's renewal month is December.",
+       "score": 0.6716
+      },
+      {
+       "text": "For the record, Underhill Provisions Union's primary contact is Farid Haddad.",
+       "score": 0.4234
+      },
+      {
+       "text": "Sort by sender, archive anything older than a month, and unsubscribe as you go.",
+       "score": 0.1255
+      },
+      {
+       "text": "To agree on one or two concrete changes to how the team works.",
+       "score": 0.088
+      },
+      {
+       "text": "I read an article about how people choose a account tier; one person there picked Premier.",
+       "score": 0.0762
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   },
+   {
+    "qid": "t40-u00-q16",
+    "type": "recall",
+    "query": "Remind me, what is my badge code?",
+    "expected": "BDG-8B5FB7",
+    "stale": [],
+    "as_of": null,
+    "now": 1754872630.116,
+    "distance_turns": 51,
+    "phrasing": "lexical",
+    "memory_service": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "linked_entities": [
+      {
+       "entity_id": "en_db58d76c1315604ef278",
+       "canonical": "user",
+       "matched": "first person",
+       "method": "self"
+      }
+     ],
+     "weights": {
+      "relevance": 0.55,
+      "recency": 0.2,
+      "importance": 0.25,
+      "entity_match_share": 0.3
+     },
+     "candidates_scored": 80,
+     "results": [
+      {
+       "store": "semantic",
+       "text": "user's badge code: BDG-8B5FB7",
+       "status": "current",
+       "score": 0.725565,
+       "breakdown": {
+        "relevance": 0.8342,
+        "cosine": 0.7632,
+        "entity_match": 1.0,
+        "recency": 0.4587,
+        "importance": 0.7,
+        "age_days": 33.73,
+        "weighted": {
+         "relevance": 0.4588,
+         "recency": 0.0917,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 12,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's project codename: Wolfram",
+       "status": "current",
+       "score": 0.648568,
+       "breakdown": {
+        "relevance": 0.5057,
+        "cosine": 0.2939,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2782,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 56,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's preferred editor: Zed",
+       "status": "current",
+       "score": 0.637729,
+       "breakdown": {
+        "relevance": 0.4633,
+        "cosine": 0.2333,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.75,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2548,
+         "recency": 0.1954,
+         "importance": 0.1875
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 26,
+       "open_contradictions": 0
+      },
+      {
+       "store": "semantic",
+       "text": "user's employer: Copperfield Energy",
+       "status": "current",
+       "score": 0.632441,
+       "breakdown": {
+        "relevance": 0.4764,
+        "cosine": 0.252,
+        "entity_match": 1.0,
+        "recency": 0.977,
+        "importance": 0.7,
+        "age_days": 1.01,
+        "weighted": {
+         "relevance": 0.262,
+         "recency": 0.1954,
+         "importance": 0.175
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 54,
+       "open_contradictions": 0
+      },
+      {
+       "store": "episodic",
+       "text": "Reminder that my preferred editor is Zed.",
+       "status": "active",
+       "score": 0.589495,
+       "breakdown": {
+        "relevance": 0.4438,
+        "cosine": 0.2054,
+        "entity_match": 1.0,
+        "recency": 0.9771,
+        "importance": 0.6,
+        "age_days": 1.0,
+        "weighted": {
+         "relevance": 0.2441,
+         "recency": 0.1954,
+         "importance": 0.15
+        },
+        "contested_penalty": 1.0
+       },
+       "turn": 60,
+       "open_contradictions": 0
+      }
+     ]
+    },
+    "naive_vector": {
+     "hit@1": true,
+     "hit@3": true,
+     "hit@5": true,
+     "hit@10": true,
+     "first_mention": "correct",
+     "results": [
+      {
+       "text": "My badge code is BDG-8B5FB7.",
+       "score": 0.7632
+      },
+      {
+       "text": "Got it, your badge code is BDG-8B5FB7.",
+       "score": 0.4991
+      },
+      {
+       "text": "My phone model is Redmi Note 13.",
+       "score": 0.2857
+      },
+      {
+       "text": "Just so you know, my project codename is Zephyr.",
+       "score": 0.268
+      },
+      {
+       "text": "My car model is Mazda CX-5.",
+       "score": 0.2624
+      }
+     ]
+    },
+    "sliding_window": {
+     "hit@1": false,
+     "hit@3": false,
+     "hit@5": false,
+     "hit@10": false,
+     "first_mention": "none",
+     "window_turns": 20,
+     "results": [
+      {
+       "text": "Okay, saved."
+      },
+      {
+       "text": "For the record, Keiko's home city is Stavanger."
+      },
+      {
+       "text": "Understood."
+      },
+      {
+       "text": "Reminder that my preferred editor is Zed."
+      },
+      {
+       "text": "Noted."
+      },
+      {
+       "text": "As I said, my phone model is Nothing Phone 2."
+      }
+     ]
+    }
+   }
+  ],
+  "consolidation": {
+   "stats": {
+    "sessions": 2,
+    "episodes_compacted": 26,
+    "bytes_before": 27693,
+    "bytes_after": 2377,
+    "facts_recovered": 0,
+    "summaries_failed": 0
+   },
+   "before": {
+    "budget_bytes": 0,
+    "used_bytes": 90945,
+    "recomputed_bytes": 90945,
+    "episodic": {
+     "bytes": 67959,
+     "rows": 64,
+     "tombstones": 0,
+     "summaries": 0
+    },
+    "semantic": {
+     "bytes": 22986,
+     "rows": 22,
+     "current": 18
+    },
+    "short_term": {
+     "chars": 2166,
+     "rows": 58,
+     "counted_in_budget": false
+    }
+   },
+   "after": {
+    "budget_bytes": 0,
+    "used_bytes": 65629,
+    "recomputed_bytes": 65629,
+    "episodic": {
+     "bytes": 42643,
+     "rows": 66,
+     "tombstones": 26,
+     "summaries": 2
+    },
+    "semantic": {
+     "bytes": 22986,
+     "rows": 22,
+     "current": 18
+    },
+    "short_term": {
+     "chars": 1227,
+     "rows": 34,
+     "counted_in_budget": false
+    }
+   }
+  }
+ }
+}
