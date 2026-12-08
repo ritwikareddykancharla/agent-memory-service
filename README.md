@@ -1,5 +1,7 @@
 # Agent memory service
 
+**Live UI:** https://d3ou6cyk65v5bp.cloudfront.net · **Design:** [doc/system_design.md](doc/system_design.md) · **Diagram:** [doc/architecture.excalidraw](doc/architecture.excalidraw)
+
 Memory for conversational agents, built as a standalone HTTP service with its own API instead of a module inside one agent. An agent posts each conversation turn to the service and asks it what is relevant before answering. The service keeps three stores per user:
 
 - **Short-term**: a bounded window of the most recent turns of each session.
